@@ -1088,6 +1088,42 @@
           ]
         },
         {
+          "breeder": "PanTerra Pets",
+          "product_name": "Ghost Mantis (P. paradoxa)",
+          "price": 21.99,
+          "available": true,
+          "url": "https://www.panterrapets.com/products/ghost-mantis",
+          "quantity": 5,
+          "per_unit_price": 4.4,
+          "variants": [
+            {
+              "label": "Single (L3/L4)",
+              "price": 21.99,
+              "available": true
+            },
+            {
+              "label": "Fresh Adult Female",
+              "price": 40.99,
+              "available": false
+            },
+            {
+              "label": "5 pack (L2/L3)",
+              "price": 75.96,
+              "available": false
+            },
+            {
+              "label": "10 pack (L2/L3)",
+              "price": 132.93,
+              "available": false
+            },
+            {
+              "label": "Fresh Adult Male",
+              "price": 35.99,
+              "available": false
+            }
+          ]
+        },
+        {
           "breeder": "The World of Isopods",
           "product_name": "Ghost Mantis",
           "price": 30.0,
@@ -1116,42 +1152,6 @@
           ]
         },
         {
-          "breeder": "PanTerra Pets",
-          "product_name": "Ghost Mantis (P. paradoxa)",
-          "price": 21.99,
-          "available": false,
-          "url": "https://www.panterrapets.com/products/ghost-mantis",
-          "quantity": 5,
-          "per_unit_price": 4.4,
-          "variants": [
-            {
-              "label": "Single (L3/L4)",
-              "price": 21.99,
-              "available": false
-            },
-            {
-              "label": "Fresh Adult Female",
-              "price": 40.99,
-              "available": false
-            },
-            {
-              "label": "5 pack (L2/L3)",
-              "price": 75.96,
-              "available": false
-            },
-            {
-              "label": "10 pack (L2/L3)",
-              "price": 132.93,
-              "available": false
-            },
-            {
-              "label": "Fresh Adult Male",
-              "price": 35.99,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "Heart Leaf Tropicals",
           "product_name": "Ghost Mantis  (Phyllocrania paradoxa) - i3/i4",
           "price": 35.0,
@@ -1161,8 +1161,8 @@
         }
       ],
       "supplier_count": 5,
-      "in_stock_count": 2,
-      "best_price": 25.5,
+      "in_stock_count": 3,
+      "best_price": 21.99,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=live+ghost+mantis&tag=getlivebugs-20",
         "creature_label": "Live Ghost Mantis",
@@ -1722,12 +1722,12 @@
           "breeder": "The World of Isopods",
           "product_name": "Giant Shield Mantis",
           "price": 35.0,
-          "available": true,
+          "available": false,
           "url": "https://theworldofisopods.com/products/giant-shield-mantis"
         }
       ],
       "supplier_count": 2,
-      "in_stock_count": 2,
+      "in_stock_count": 1,
       "best_price": 35.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=live+giant+shield+mantis&tag=getlivebugs-20",
@@ -2012,12 +2012,11 @@
           ]
         },
         {
-          "breeder": "Heart Leaf Tropicals",
-          "product_name": "Orchid Mantis  (Hymenopus coronatus) - i2/i3 (Indonesian variant)",
-          "price": 120.0,
+          "breeder": "The World of Isopods",
+          "product_name": "Orchid Mantis",
+          "price": 60.0,
           "available": true,
-          "url": "https://heartleaftropicals.com/products/orchid-mantis",
-          "life_stage": "Instar 2"
+          "url": "https://theworldofisopods.com/products/orchid-mantis"
         },
         {
           "breeder": "PanTerra Pets",
@@ -2059,23 +2058,24 @@
           ]
         },
         {
-          "breeder": "The World of Isopods",
-          "product_name": "Orchid Mantis",
-          "price": 60.0,
-          "available": false,
-          "url": "https://theworldofisopods.com/products/orchid-mantis"
-        },
-        {
           "breeder": "US Invertebrate LLC",
           "product_name": "Orchid Mantis (Hymenopus coronatus)",
           "price": 69.0,
           "available": false,
           "url": "https://usinvertebratellc.com/products/orchid-mantis-hymenopus-coronatus"
+        },
+        {
+          "breeder": "Heart Leaf Tropicals",
+          "product_name": "Orchid Mantis  (Hymenopus coronatus) - i2/i3 (Indonesian variant)",
+          "price": 120.0,
+          "available": false,
+          "url": "https://heartleaftropicals.com/products/orchid-mantis",
+          "life_stage": "Instar 2"
         }
       ],
       "supplier_count": 5,
       "in_stock_count": 2,
-      "best_price": 75.0,
+      "best_price": 60.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=live+orchid+mantis&tag=getlivebugs-20",
         "creature_label": "Live Orchid Mantis",
@@ -2837,19 +2837,19 @@
         {
           "breeder": "The Bio Dude",
           "product_name": "Grammostola pulchra - Brazilian Black Tarantula for Sale (Grammostola quirogai) | TDE",
-          "price": 74.29,
+          "price": 45.0,
           "available": true,
           "url": "https://thebiodude.com/products/grammostola-pulchra-brazilian-black-tarantula-for-sale-grammostola-quirogai-live-arrival-guarantee",
           "size": "3/4–1\"",
           "variants": [
             {
               "label": "3/4-1\"",
-              "price": 74.29,
+              "price": 45.0,
               "available": true
             },
             {
-              "label": "2-2.5\" Male",
-              "price": 175.0,
+              "label": "1.5-2.5\" Male",
+              "price": 85.0,
               "available": true
             },
             {
@@ -2899,22 +2899,6 @@
           ]
         },
         {
-          "breeder": "Micro Wilderness",
-          "product_name": "Grammostola pulchra - Unsexed - Brazilian Black",
-          "price": 99.99,
-          "available": true,
-          "url": "https://www.microwilderness.com/products/grammostola-pulchra",
-          "size": "1\"",
-          "sex": "Unsexed",
-          "variants": [
-            {
-              "label": "1”",
-              "price": 99.99,
-              "available": true
-            }
-          ]
-        },
-        {
           "breeder": "US Invertebrate LLC",
           "product_name": "Grammostola pulchra (Brazilian Black)",
           "price": 100.0,
@@ -2924,6 +2908,22 @@
             {
               "label": "1",
               "price": 100.0,
+              "available": true
+            }
+          ]
+        },
+        {
+          "breeder": "Micro Wilderness",
+          "product_name": "Grammostola pulchra - Unsexed - Brazilian Black",
+          "price": 299.99,
+          "available": true,
+          "url": "https://www.microwilderness.com/products/grammostola-pulchra",
+          "size": "3\"",
+          "sex": "Unsexed",
+          "variants": [
+            {
+              "label": "3”",
+              "price": 299.99,
               "available": true
             }
           ]
@@ -3086,6 +3086,26 @@
           ]
         },
         {
+          "breeder": "The Bio Dude",
+          "product_name": "Grammostola rosea RCF - Chilean Rose Hair 'Red' Tarantula for Sale | TDE",
+          "price": 47.5,
+          "available": true,
+          "url": "https://thebiodude.com/products/grammostola-rosea-rcf-chilean-rose-hair-red-tarantula-for-sale-live-arrival-guarantee",
+          "size": "3/4–1.25\"",
+          "variants": [
+            {
+              "label": "3/4-1.25\"",
+              "price": 47.5,
+              "available": true
+            },
+            {
+              "label": "2-2.5\"",
+              "price": 84.73,
+              "available": true
+            }
+          ]
+        },
+        {
           "breeder": "The Defiant Forest",
           "product_name": "Chilean Rose Hair Tarantula, Grammostola rosea | Red Color Factor - Terrestrial Species",
           "price": 48.0,
@@ -3129,7 +3149,7 @@
             {
               "label": "1.5-2\" Juvenile",
               "price": 150.0,
-              "available": false
+              "available": true
             },
             {
               "label": "2\" MALE Juvenile",
@@ -3177,42 +3197,6 @@
           "size": "0.66\""
         },
         {
-          "breeder": "The Bio Dude",
-          "product_name": "Grammostola rosea RCF - Chilean Rose Hair 'Red' Tarantula for Sale | TDE",
-          "price": 71.29,
-          "available": true,
-          "url": "https://thebiodude.com/products/grammostola-rosea-rcf-chilean-rose-hair-red-tarantula-for-sale-live-arrival-guarantee",
-          "size": "3/4–1.25\"",
-          "variants": [
-            {
-              "label": "3/4-1.25\"",
-              "price": 71.29,
-              "available": true
-            },
-            {
-              "label": "2-2.5\"",
-              "price": 139.79,
-              "available": true
-            }
-          ]
-        },
-        {
-          "breeder": "Micro Wilderness",
-          "product_name": "Grammostola rosea Red Form- female- Chilean Rose Tarantula",
-          "price": 349.99,
-          "available": true,
-          "url": "https://www.microwilderness.com/products/grammostola-rosea-rcf",
-          "size": "3\"",
-          "sex": "Female",
-          "variants": [
-            {
-              "label": "3”",
-              "price": 349.99,
-              "available": true
-            }
-          ]
-        },
-        {
           "breeder": "FangzTV",
           "product_name": "Grammostola rosea RedForm Chilean Rose Hair 1.5-2\"",
           "price": 80.0,
@@ -3241,10 +3225,26 @@
               "available": false
             }
           ]
+        },
+        {
+          "breeder": "Micro Wilderness",
+          "product_name": "Grammostola rosea Red Form- female- Chilean Rose Tarantula",
+          "price": 349.99,
+          "available": false,
+          "url": "https://www.microwilderness.com/products/grammostola-rosea-rcf",
+          "size": "3\"",
+          "sex": "Female",
+          "variants": [
+            {
+              "label": "3”",
+              "price": 349.99,
+              "available": false
+            }
+          ]
         }
       ],
       "supplier_count": 10,
-      "in_stock_count": 7,
+      "in_stock_count": 6,
       "best_price": 39.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=chilean+rose+tarantula+tarantula&tag=getlivebugs-20",
@@ -3321,26 +3321,6 @@
       },
       "suppliers": [
         {
-          "breeder": "The Bio Dude",
-          "product_name": "Melopoeus lividus – Cobalt Blue Tarantula (Cyriopagopus lividus) | Electric Blue Old World Fossorial | TDE",
-          "price": 36.99,
-          "available": true,
-          "url": "https://thebiodude.com/products/melopoeus-lividus-cobalt-blue-tarantula-cyriopagopus-lividus-electric-blue-old-world-fossorial-live-arrival-guarantee",
-          "size": "3/4–1\"",
-          "variants": [
-            {
-              "label": "3/4-1\"",
-              "price": 36.99,
-              "available": true
-            },
-            {
-              "label": "1.25-1.5\"",
-              "price": 54.99,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "Spider Shoppe",
           "product_name": "[Vancouver Pick-up] Melopoeus lividus (Cobalt Blue)",
           "price": 38.0,
@@ -3390,6 +3370,26 @@
           "available": true,
           "url": "https://www.fangztv.com/products/cyriopagopus-lividus-cobalt-blue-tarantula-subadult-adult",
           "life_stage": "Sub-adult"
+        },
+        {
+          "breeder": "The Bio Dude",
+          "product_name": "Melopoeus lividus – Cobalt Blue Tarantula (Cyriopagopus lividus) | Electric Blue Old World Fossorial | TDE",
+          "price": 13.21,
+          "available": false,
+          "url": "https://thebiodude.com/products/melopoeus-lividus-cobalt-blue-tarantula-cyriopagopus-lividus-electric-blue-old-world-fossorial-live-arrival-guarantee",
+          "size": "3/4–1\"",
+          "variants": [
+            {
+              "label": "3/4-1\"",
+              "price": 13.21,
+              "available": false
+            },
+            {
+              "label": "1.25-1.5\"",
+              "price": 54.99,
+              "available": false
+            }
+          ]
         },
         {
           "breeder": "Exotics Source",
@@ -3443,8 +3443,8 @@
         }
       ],
       "supplier_count": 8,
-      "in_stock_count": 5,
-      "best_price": 36.99,
+      "in_stock_count": 4,
+      "best_price": 38.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=cobalt+blue+tarantula+tarantula&tag=getlivebugs-20",
         "creature_label": "Cobalt Blue Tarantula",
@@ -3709,41 +3709,6 @@
       },
       "suppliers": [
         {
-          "breeder": "Spider Shoppe",
-          "product_name": "[Vancouver Pick-up] Tliltocatl albopilosum (Nicaraguan Curly Hair)",
-          "price": 10.0,
-          "available": true,
-          "url": "https://spidershoppe.com/products/vancouver-picl-up-tliltocatl-albopilosum-nicaraguan-curly-hair",
-          "size": "0.25\"",
-          "variants": [
-            {
-              "label": "0.25\"",
-              "price": 10.0,
-              "available": false
-            },
-            {
-              "label": "0.5-0.75\"",
-              "price": 16.0,
-              "available": false
-            },
-            {
-              "label": "2-2.5\" Female",
-              "price": 52.0,
-              "available": true
-            },
-            {
-              "label": "3-4\" Female",
-              "price": 58.0,
-              "available": false
-            },
-            {
-              "label": "4\" Male",
-              "price": 28.0,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "FangzTV",
           "product_name": "Tliltocatl albopilosus Honduran curlyhair tarantula .25''",
           "price": 10.0,
@@ -3855,21 +3820,6 @@
           ]
         },
         {
-          "breeder": "Exotics Source",
-          "product_name": "Curly Hair Tarantula",
-          "price": 35.0,
-          "available": true,
-          "url": "https://exoticssource.com/products/curly-hair-tarantula",
-          "world": "New World",
-          "variants": [
-            {
-              "label": "Med/Large",
-              "price": 35.0,
-              "available": true
-            }
-          ]
-        },
-        {
           "breeder": "Big Apple Herp",
           "product_name": "Curly Hair Tarantulas",
           "price": 39.95,
@@ -3899,6 +3849,41 @@
           ]
         },
         {
+          "breeder": "Spider Shoppe",
+          "product_name": "[Vancouver Pick-up] Tliltocatl albopilosum (Nicaraguan Curly Hair)",
+          "price": 10.0,
+          "available": false,
+          "url": "https://spidershoppe.com/products/vancouver-picl-up-tliltocatl-albopilosum-nicaraguan-curly-hair",
+          "size": "0.25\"",
+          "variants": [
+            {
+              "label": "0.25\"",
+              "price": 10.0,
+              "available": false
+            },
+            {
+              "label": "0.5-0.75\"",
+              "price": 16.0,
+              "available": false
+            },
+            {
+              "label": "2-2.5\" Female",
+              "price": 52.0,
+              "available": false
+            },
+            {
+              "label": "3-4\" Female",
+              "price": 58.0,
+              "available": false
+            },
+            {
+              "label": "4\" Male",
+              "price": 28.0,
+              "available": false
+            }
+          ]
+        },
+        {
           "breeder": "Imperial Reptiles",
           "product_name": "Curly Hair Tarantula (Tliltocatl albopilosus)",
           "price": 29.99,
@@ -3919,6 +3904,21 @@
             {
               "label": "2-4\"",
               "price": 39.99,
+              "available": false
+            }
+          ]
+        },
+        {
+          "breeder": "Exotics Source",
+          "product_name": "Curly Hair Tarantula",
+          "price": 35.0,
+          "available": false,
+          "url": "https://exoticssource.com/products/curly-hair-tarantula",
+          "world": "New World",
+          "variants": [
+            {
+              "label": "Med/Large",
+              "price": 35.0,
               "available": false
             }
           ]
@@ -3946,7 +3946,7 @@
         }
       ],
       "supplier_count": 12,
-      "in_stock_count": 10,
+      "in_stock_count": 8,
       "best_price": 10.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=curly+hair+tarantula+tarantula&tag=getlivebugs-20",
@@ -4817,13 +4817,6 @@
           ]
         },
         {
-          "breeder": "TC Insects",
-          "product_name": "Tliltocatl vagans | Mexican Red rump tarantula",
-          "price": 69.99,
-          "available": true,
-          "url": "https://tcinsects.com/product/mexican-red-rump-tarantula/"
-        },
-        {
           "breeder": "Micro Wilderness",
           "product_name": "Tliltocatl vagans - Unsexed - Mexican Red Rump Tarantula",
           "price": 17.99,
@@ -4885,8 +4878,8 @@
           "per_unit_price": null
         }
       ],
-      "supplier_count": 7,
-      "in_stock_count": 4,
+      "supplier_count": 6,
+      "in_stock_count": 3,
       "best_price": 19.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=mexican+red+rump+tarantula+tarantula&tag=getlivebugs-20",
@@ -4966,14 +4959,14 @@
         {
           "breeder": "The Bio Dude",
           "product_name": "Pterinochilus murinus 'Usambara' – Orange Baboon Tarantula | RCF Red Color Form | TDE",
-          "price": 19.79,
+          "price": 8.03,
           "available": true,
           "url": "https://thebiodude.com/products/pterinochilus-murinus-usambara-orange-baboon-tarantula-rcf-red-color-form-live-arrival-guarantee",
           "size": "3/4–1\"",
           "variants": [
             {
               "label": "3/4-1\"",
-              "price": 19.79,
+              "price": 8.03,
               "available": true
             },
             {
@@ -4992,16 +4985,6 @@
               "available": false
             }
           ]
-        },
-        {
-          "breeder": "Fear Not Tarantulas",
-          "product_name": "Pterinochilus murinus (Orange Baboon Tarantula, OBT) LARGER About 1 1/4\" - 1 1/2\"",
-          "price": 25.0,
-          "available": true,
-          "url": "https://fearnottarantulas.com/products/pterinochilus-murinus-orange-baboon-tarantula-obt",
-          "size": "1/4–1\"",
-          "world": "Old World",
-          "habitat": "Terrestrial"
         },
         {
           "breeder": "Spider Shoppe",
@@ -5073,6 +5056,16 @@
           ]
         },
         {
+          "breeder": "Fear Not Tarantulas",
+          "product_name": "Pterinochilus murinus (Orange Baboon Tarantula, OBT) LARGER About 1 1/4\" - 1 1/2\"",
+          "price": 25.0,
+          "available": false,
+          "url": "https://fearnottarantulas.com/products/pterinochilus-murinus-orange-baboon-tarantula-obt",
+          "size": "1/4–1\"",
+          "world": "Old World",
+          "habitat": "Terrestrial"
+        },
+        {
           "breeder": "The Defiant Forest",
           "product_name": "Orange Starburst Baboon Tarantula, Pterinochilus murinus - Fast and Defensive Species",
           "price": 28.0,
@@ -5136,8 +5129,8 @@
         }
       ],
       "supplier_count": 9,
-      "in_stock_count": 6,
-      "best_price": 19.79,
+      "in_stock_count": 5,
+      "best_price": 8.03,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=orange+baboon+tarantula+tarantula&tag=getlivebugs-20",
         "creature_label": "Orange Baboon Tarantula",
@@ -5239,7 +5232,7 @@
             {
               "label": "2\" (WC)",
               "price": 36.0,
-              "available": true
+              "available": false
             },
             {
               "label": "1-2\"",
@@ -5389,13 +5382,6 @@
           ]
         },
         {
-          "breeder": "TC Insects",
-          "product_name": "Pink Toe Tarantula (Avicularia avicularia)",
-          "price": 35.0,
-          "available": false,
-          "url": "https://tcinsects.com/product/pink-toe-tarantula-for-sale/"
-        },
-        {
           "breeder": "The Bio Dude",
           "product_name": "Avicularia avicularia M6 – Metallic Pink Toe Tarantula | Shimmering Morphotype | TDE",
           "price": 47.79,
@@ -5445,7 +5431,7 @@
           ]
         }
       ],
-      "supplier_count": 13,
+      "supplier_count": 12,
       "in_stock_count": 6,
       "best_price": 24.0,
       "amazon": {
@@ -5934,8 +5920,8 @@
       "photo_is_base_species": false,
       "price_range": "1-3",
       "best_price": 6.0,
-      "supplier_count": 15,
-      "in_stock_count": 9,
+      "supplier_count": 14,
+      "in_stock_count": 7,
       "suppliers": [
         {
           "breeder": "The Defiant Forest",
@@ -6088,32 +6074,11 @@
           ]
         },
         {
-          "breeder": "TC Insects",
-          "product_name": "Porcellio Laevis &#8220;Milkback&#8221;",
-          "price": 9.99,
-          "available": true,
-          "url": "https://tcinsects.com/product/porcellio-laevis-milkback-for-sale/"
-        },
-        {
           "breeder": "US Invertebrate LLC",
           "product_name": "Porcellio Laevis “Dairy Cow”",
           "price": 18.0,
           "available": true,
           "url": "https://usinvertebratellc.com/products/pocellio-laevis-diary-cow"
-        },
-        {
-          "breeder": "Rubber Ducky Isopods",
-          "product_name": "\"Orange Dairy Cow\" THE Perfect BioActive Isopod (Porcellio laevis)",
-          "price": 24.49,
-          "available": true,
-          "url": "https://rubberduckyisopods.com/products/orange-dairy-cow-the-perfect-bioactive-isopod-porcellio-laevis-10-100-count",
-          "variants": [
-            {
-              "label": "10",
-              "price": 24.49,
-              "available": true
-            }
-          ]
         },
         {
           "breeder": "Holy-Poly Isopods",
@@ -6200,6 +6165,20 @@
               "available": false
             }
           ]
+        },
+        {
+          "breeder": "Rubber Ducky Isopods",
+          "product_name": "\"Orange Dairy Cow\" THE Perfect BioActive Isopod (Porcellio laevis)",
+          "price": 24.49,
+          "available": false,
+          "url": "https://rubberduckyisopods.com/products/orange-dairy-cow-the-perfect-bioactive-isopod-porcellio-laevis-10-100-count",
+          "variants": [
+            {
+              "label": "10",
+              "price": 24.49,
+              "available": false
+            }
+          ]
         }
       ],
       "amazon": {
@@ -6265,7 +6244,7 @@
       "price_range": "1-2",
       "best_price": 10.0,
       "supplier_count": 14,
-      "in_stock_count": 8,
+      "in_stock_count": 7,
       "suppliers": [
         {
           "breeder": "The Defiant Forest",
@@ -6424,35 +6403,6 @@
           ]
         },
         {
-          "breeder": "I Heart Bugs",
-          "product_name": "Powder Party Mix Isopods (Porcellionides pruinosus)",
-          "price": 12.0,
-          "available": true,
-          "url": "https://iheartbugs.com/products/porcellionides-pruinosus-blue-and-orange-mix",
-          "variants": [
-            {
-              "label": "15 Powder Party Mix Isopods",
-              "price": 12.0,
-              "available": true
-            },
-            {
-              "label": "50 Powder Party Mix Isopods",
-              "price": 25.0,
-              "available": false
-            },
-            {
-              "label": "100 Powder Party Mix Isopods",
-              "price": 40.0,
-              "available": false
-            },
-            {
-              "label": "500 Powder Party Mix Isopods",
-              "price": 125.0,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "Holy-Poly Isopods",
           "product_name": "Powder Orange Isopods (Porcellionides pruinosus)",
           "price": 1.0,
@@ -6557,6 +6507,35 @@
           "price": 6.99,
           "available": false,
           "url": "https://tcinsects.com/product/porcellionides-pruinosus-lemon-berry-crumble/"
+        },
+        {
+          "breeder": "I Heart Bugs",
+          "product_name": "Powder Party Mix Isopods (Porcellionides pruinosus)",
+          "price": 12.0,
+          "available": false,
+          "url": "https://iheartbugs.com/products/porcellionides-pruinosus-blue-and-orange-mix",
+          "variants": [
+            {
+              "label": "15 Powder Party Mix Isopods",
+              "price": 12.0,
+              "available": false
+            },
+            {
+              "label": "50 Powder Party Mix Isopods",
+              "price": 25.0,
+              "available": false
+            },
+            {
+              "label": "100 Powder Party Mix Isopods",
+              "price": 40.0,
+              "available": false
+            },
+            {
+              "label": "500 Powder Party Mix Isopods",
+              "price": 125.0,
+              "available": false
+            }
+          ]
         }
       ],
       "amazon": {
@@ -6850,7 +6829,7 @@
       "price_range": "20-50",
       "best_price": 19.99,
       "supplier_count": 14,
-      "in_stock_count": 8,
+      "in_stock_count": 6,
       "suppliers": [
         {
           "breeder": "Imperial Reptiles",
@@ -6986,42 +6965,31 @@
           ]
         },
         {
-          "breeder": "The World of Isopods",
-          "product_name": "Regal Jumping Spider",
-          "price": 35.0,
-          "available": true,
-          "url": "https://theworldofisopods.com/products/regal-jumping-spider",
-          "variants": [
-            {
-              "label": "Male",
-              "price": 35.0,
-              "available": true
-            },
-            {
-              "label": "Female",
-              "price": 35.0,
-              "available": false
-            }
-          ]
-        },
-        {
-          "breeder": "Fear Not Tarantulas",
-          "product_name": "Phidippus regius (Regal Jumping Spider)  FEMALE about 1\" + adult WC Possibly gravid",
-          "price": 60.0,
-          "available": true,
-          "url": "https://fearnottarantulas.com/products/phidippus-regius-regal-jumping-spider-probable-female",
-          "size": "1\"",
-          "life_stage": "Adult",
-          "sex": "Female",
-          "world": "New World",
-          "habitat": "Arboreal"
-        },
-        {
           "breeder": "Heart Leaf Tropicals",
           "product_name": "Basic Regal Jumping Spider Care Guide",
           "price": null,
           "available": true,
           "url": "https://heartleaftropicals.com/products/basic-marcgravia-care-guide-copy"
+        },
+        {
+          "breeder": "The Bio Dude",
+          "product_name": "Phidippus regius – Regal Jumping Spider | Popular Beginner-Friendly Species | TDE",
+          "price": 19.43,
+          "available": false,
+          "url": "https://thebiodude.com/products/phidippus-regius-regal-jumping-spider-popular-beginner-friendly-species-live-arrival-guarantee",
+          "size": "1/8–1/4\"",
+          "variants": [
+            {
+              "label": "1/8-1/4\" CB Well Started Juvies",
+              "price": 19.43,
+              "available": false
+            },
+            {
+              "label": "Wild Caught Mix Size",
+              "price": 19.43,
+              "available": false
+            }
+          ]
         },
         {
           "breeder": "Exotics Unlimited",
@@ -7047,32 +7015,31 @@
           ]
         },
         {
-          "breeder": "The Bio Dude",
-          "product_name": "Phidippus regius – Regal Jumping Spider | Popular Beginner-Friendly Species | TDE",
-          "price": 25.49,
-          "available": false,
-          "url": "https://thebiodude.com/products/phidippus-regius-regal-jumping-spider-popular-beginner-friendly-species-live-arrival-guarantee",
-          "size": "1/8–1/4\"",
-          "variants": [
-            {
-              "label": "1/8-1/4\" CB Well Started Juvies",
-              "price": 25.49,
-              "available": false
-            },
-            {
-              "label": "Wild Caught Mix Size",
-              "price": 34.99,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "TC Insects",
           "product_name": "Regal Jumping Spider | Phidippus regius | Male",
           "price": 32.99,
           "available": false,
           "url": "https://tcinsects.com/product/bold-jumping-spider-phidippus-regius-male/",
           "sex": "Male"
+        },
+        {
+          "breeder": "The World of Isopods",
+          "product_name": "Regal Jumping Spider",
+          "price": 35.0,
+          "available": false,
+          "url": "https://theworldofisopods.com/products/regal-jumping-spider",
+          "variants": [
+            {
+              "label": "Male",
+              "price": 35.0,
+              "available": false
+            },
+            {
+              "label": "Female",
+              "price": 35.0,
+              "available": false
+            }
+          ]
         },
         {
           "breeder": "Spider Shoppe",
@@ -7119,6 +7086,18 @@
           "url": "https://www.microwilderness.com/products/phiddipus-regius-regal-jumping-spider-unsexed-cb",
           "life_stage": "Adult",
           "sex": "Female"
+        },
+        {
+          "breeder": "Fear Not Tarantulas",
+          "product_name": "Phidippus regius (Regal Jumping Spider)  FEMALE about 1\" + adult WC Possibly gravid",
+          "price": 60.0,
+          "available": false,
+          "url": "https://fearnottarantulas.com/products/phidippus-regius-regal-jumping-spider-probable-female",
+          "size": "1\"",
+          "life_stage": "Adult",
+          "sex": "Female",
+          "world": "New World",
+          "habitat": "Arboreal"
         }
       ],
       "amazon": {
@@ -7312,7 +7291,7 @@
             {
               "label": "0.5\"",
               "price": 20.0,
-              "available": true
+              "available": false
             }
           ]
         },
@@ -7520,8 +7499,8 @@
       "photo_is_base_species": false,
       "price_range": "30-70",
       "best_price": 19.0,
-      "supplier_count": 10,
-      "in_stock_count": 6,
+      "supplier_count": 9,
+      "in_stock_count": 5,
       "suppliers": [
         {
           "breeder": "Fear Not Tarantulas",
@@ -7585,26 +7564,6 @@
           "size": "0.75\""
         },
         {
-          "breeder": "Spider Shoppe",
-          "product_name": "[Vancouver Pick-up] Grammostola pulchripes (Chaco Golden-Knee)",
-          "price": 38.0,
-          "available": true,
-          "url": "https://spidershoppe.com/products/vancouver-pick-up-grammostola-pulchripes-chaco-golden-knee",
-          "size": "0.5\"",
-          "variants": [
-            {
-              "label": "0.5\"",
-              "price": 38.0,
-              "available": true
-            },
-            {
-              "label": "3-4\" Female",
-              "price": 178.0,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "Micro Wilderness",
           "product_name": "Grammostola pulchripes -unsexed- Chaco Golden Knee Tarantula",
           "price": 59.99,
@@ -7622,6 +7581,26 @@
               "label": "1.5”",
               "price": 99.99,
               "available": true
+            }
+          ]
+        },
+        {
+          "breeder": "Spider Shoppe",
+          "product_name": "[Vancouver Pick-up] Grammostola pulchripes (Chaco Golden-Knee)",
+          "price": 38.0,
+          "available": false,
+          "url": "https://spidershoppe.com/products/vancouver-pick-up-grammostola-pulchripes-chaco-golden-knee",
+          "size": "0.5\"",
+          "variants": [
+            {
+              "label": "0.5\"",
+              "price": 38.0,
+              "available": false
+            },
+            {
+              "label": "3-4\" Female",
+              "price": 178.0,
+              "available": false
             }
           ]
         },
@@ -7665,13 +7644,6 @@
               "available": false
             }
           ]
-        },
-        {
-          "breeder": "TC Insects",
-          "product_name": "Grammostola pulchripes | Chaco golden knee",
-          "price": 112.0,
-          "available": false,
-          "url": "https://tcinsects.com/product/chaco-golden-knee-tarantula-for-sale/"
         }
       ],
       "amazon": {
@@ -7902,17 +7874,17 @@
       "photo_caption": null,
       "photo_is_base_species": false,
       "price_range": "60-150",
-      "best_price": 38.89,
+      "best_price": 40.0,
       "supplier_count": 11,
-      "in_stock_count": 6,
+      "in_stock_count": 4,
       "suppliers": [
         {
           "breeder": "Buddha Bugs",
-          "product_name": "Monocentropus balfouri (Socotra Island blue baboon tarantula) 0.66\"",
+          "product_name": "Monocentropus balfouri (Socotra Island blue baboon tarantula) 1\"",
           "price": 45.0,
           "available": true,
           "url": "https://buddha-bugs.com/products/monocentropus-balfouri-socotra-island-blue-baboon-tarantula-for-sale",
-          "size": "0.66\"",
+          "size": "1\"",
           "quantity": 5,
           "per_unit_price": 9.0,
           "variants": [
@@ -7924,42 +7896,7 @@
             {
               "label": "5 ct communal",
               "price": 225.0,
-              "available": false
-            }
-          ]
-        },
-        {
-          "breeder": "The Bio Dude",
-          "product_name": "Monocentropus balfouri - Socotra Island Blue Tarantula for Sale | TDE",
-          "price": 38.89,
-          "available": true,
-          "url": "https://thebiodude.com/products/monocentropus-balfouri-socotra-island-blue-tarantula-for-sale-live-arrival-guarantee",
-          "size": "1/4–1/2\"",
-          "variants": [
-            {
-              "label": "1/4-1/2\"",
-              "price": 38.89,
               "available": true
-            },
-            {
-              "label": "1\"+",
-              "price": 56.49,
-              "available": false
-            },
-            {
-              "label": "1.5\"",
-              "price": 59.99,
-              "available": false
-            },
-            {
-              "label": "3-4\" Unsexed",
-              "price": 107.99,
-              "available": false
-            },
-            {
-              "label": "Mature Female",
-              "price": 146.89,
-              "available": false
             }
           ]
         },
@@ -7979,26 +7916,6 @@
             {
               "label": "1.5 - 2.0\" - $56.00 ea.",
               "price": 56.0,
-              "available": true
-            }
-          ]
-        },
-        {
-          "breeder": "Spider Shoppe",
-          "product_name": "[Vancouver Pick-up] Monocentropus balfouri (Socotra Island Blue Baboon)",
-          "price": 48.0,
-          "available": true,
-          "url": "https://spidershoppe.com/products/vancouver-pick-up-monocentropus-balfouri-socotra-island-blue-baboon-copy",
-          "size": "1.5\"",
-          "variants": [
-            {
-              "label": "1.5\"",
-              "price": 54.0,
-              "available": false
-            },
-            {
-              "label": "0.5-0.75\"",
-              "price": 48.0,
               "available": true
             }
           ]
@@ -8025,6 +7942,61 @@
           "price": 55.0,
           "available": true,
           "url": "https://www.fangztv.com/products/monocentropus-balfouri-2-socotra-island-blue-baboon-kept-communally"
+        },
+        {
+          "breeder": "The Bio Dude",
+          "product_name": "Monocentropus balfouri - Socotra Island Blue Tarantula for Sale | TDE",
+          "price": 22.79,
+          "available": false,
+          "url": "https://thebiodude.com/products/monocentropus-balfouri-socotra-island-blue-tarantula-for-sale-live-arrival-guarantee",
+          "size": "1/4–1/2\"",
+          "variants": [
+            {
+              "label": "1/4-1/2\"",
+              "price": 22.79,
+              "available": false
+            },
+            {
+              "label": "1\"+",
+              "price": 56.49,
+              "available": false
+            },
+            {
+              "label": "1.5\"",
+              "price": 59.99,
+              "available": false
+            },
+            {
+              "label": "3-4\" Unsexed",
+              "price": 107.99,
+              "available": false
+            },
+            {
+              "label": "Mature Female",
+              "price": 146.89,
+              "available": false
+            }
+          ]
+        },
+        {
+          "breeder": "Spider Shoppe",
+          "product_name": "[Vancouver Pick-up] Monocentropus balfouri (Socotra Island Blue Baboon)",
+          "price": 48.0,
+          "available": false,
+          "url": "https://spidershoppe.com/products/vancouver-pick-up-monocentropus-balfouri-socotra-island-blue-baboon-copy",
+          "size": "1.5\"",
+          "variants": [
+            {
+              "label": "1.5\"",
+              "price": 54.0,
+              "available": false
+            },
+            {
+              "label": "0.5-0.75\"",
+              "price": 48.0,
+              "available": false
+            }
+          ]
         },
         {
           "breeder": "Exotics Unlimited",
@@ -8767,7 +8739,7 @@
       "photo_is_base_species": false,
       "price_range": "10-25",
       "best_price": 4.0,
-      "supplier_count": 7,
+      "supplier_count": 8,
       "in_stock_count": 4,
       "suppliers": [
         {
@@ -8869,6 +8841,13 @@
           ]
         },
         {
+          "breeder": "TC Insects",
+          "product_name": "Bumblebee Millipede",
+          "price": 6.99,
+          "available": false,
+          "url": "https://tcinsects.com/product/bumblebee-millipede/"
+        },
+        {
           "breeder": "US Invertebrate LLC",
           "product_name": "Anadenobolus monilicornis (Bumblebee Millipede)",
           "price": 8.0,
@@ -8964,8 +8943,8 @@
       "photo_is_base_species": false,
       "price_range": "10-20",
       "best_price": 10.0,
-      "supplier_count": 6,
-      "in_stock_count": 3,
+      "supplier_count": 7,
+      "in_stock_count": 4,
       "suppliers": [
         {
           "breeder": "The World of Isopods",
@@ -8973,6 +8952,13 @@
           "price": 10.0,
           "available": true,
           "url": "https://theworldofisopods.com/products/florida-ivory-millipedes"
+        },
+        {
+          "breeder": "TC Insects",
+          "product_name": "Florida Ivory Millipede",
+          "price": 12.99,
+          "available": true,
+          "url": "https://tcinsects.com/product/florida-ivory-millipede/"
         },
         {
           "breeder": "Insect Sales",
@@ -9667,27 +9653,8 @@
       "price_range": "20-50",
       "best_price": 29.99,
       "supplier_count": 6,
-      "in_stock_count": 3,
+      "in_stock_count": 2,
       "suppliers": [
-        {
-          "breeder": "David's Beetles",
-          "product_name": "LARVAE: Eastern Hercules beetle (Dynastes tityus)",
-          "price": 29.99,
-          "available": true,
-          "url": "https://davidsbeetles.com/products/larvae-dynastes-tityus",
-          "variants": [
-            {
-              "label": "L1/L2",
-              "price": 29.99,
-              "available": false
-            },
-            {
-              "label": "L3",
-              "price": 30.0,
-              "available": true
-            }
-          ]
-        },
         {
           "breeder": "James' Beetle Farm",
           "product_name": "Eastern Hercules (Dynastes tityus)",
@@ -9776,6 +9743,25 @@
             {
               "label": "L3",
               "price": 40.0,
+              "available": false
+            }
+          ]
+        },
+        {
+          "breeder": "David's Beetles",
+          "product_name": "LARVAE: Eastern Hercules beetle (Dynastes tityus)",
+          "price": 29.99,
+          "available": false,
+          "url": "https://davidsbeetles.com/products/larvae-dynastes-tityus",
+          "variants": [
+            {
+              "label": "L1/L2",
+              "price": 29.99,
+              "available": false
+            },
+            {
+              "label": "L3",
+              "price": 30.0,
               "available": false
             }
           ]
@@ -10204,7 +10190,7 @@
             },
             {
               "label": "1 lb - Approx. 350- 500 Worms",
-              "price": 54.99,
+              "price": 50.0,
               "available": true
             },
             {
@@ -10710,8 +10696,8 @@
   "meta": {
     "total_species": 58,
     "total_suppliers": 40,
-    "last_updated": "November 25, 2026",
-    "next_update": "November 29, 2026",
-    "last_updated_iso": "2026-11-25T17:01:01.870474+00:00"
+    "last_updated": "November 29, 2026",
+    "next_update": "December 02, 2026",
+    "last_updated_iso": "2026-11-29T15:20:49.576500+00:00"
   }
 }
