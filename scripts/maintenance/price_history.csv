@@ -7500,3 +7500,79 @@ timestamp,supplier,product_id,product_name,old_price,new_price,change_pct
 2026-12-03T06:32:56.398635+00:00,AntGear,antgear:pogo-occidentalis,Western Harvester Ants (Pogonomyrmex occidentalis),44.99,59.99,33.3
 2026-12-03T06:32:56.398635+00:00,AntGear,antgear:pogonomyrmex-rugosus,Rough Harvester Ant (Pogonomyrmex rugosus),41.24,54.99,33.3
 2026-12-03T06:32:56.398635+00:00,AntGear,antgear:pheidole-rhea,Massive Big-Headed Ants (Pheidole rhea),142.49,189.99,33.3
+2026-12-06T15:23:23.874029+00:00,The Defiant Forest,the-defiant-forest:red-slate-giant-tarantla-poecilothheria-rufilata,"Giant Red Slate Tarantula, Poecilothheria rufilata - Arboreal Species",68.0,98.0,44.1
+2026-12-06T15:23:23.874029+00:00,The Defiant Forest,the-defiant-forest:colombian-purple-bloom-bird-eater-tarantula,"Ecuador Purple Bloom Bird Eater Tarantula, Pamphobeteus sp Machala - Terrestrial Species",89.0,60.0,32.6
+2026-12-06T15:23:23.874029+00:00,The Defiant Forest,the-defiant-forest:costa-rican-tailless-whipscorpions-phrynus-whitei,"Costa Rican Whip Spider, Phrynus whitei",25.0,28.0,12.0
+2026-12-06T15:23:23.874029+00:00,The Defiant Forest,the-defiant-forest:socotra-island-blue-baboon-tarantula-monocentropus-balfouri,"Socotra Island Blue Baboon Tarantula, Monocentropus balfouri - Heavy Webbing Species",40.0,39.0,2.5
+2026-12-06T15:23:23.874029+00:00,The Defiant Forest,the-defiant-forest:gooty-sapphire-ornamental-tarantula,"Gooty Sapphire Ornamental Tarantula, Poecilotheria metallica - Arboreal Species",89.0,110.0,23.6
+2026-12-06T15:23:23.874029+00:00,The Defiant Forest,the-defiant-forest:green-bottle-blue-tarantulas,"Green Bottle Blue Tarantula, Chromatopelma cyaneopubescens - Heavy Webbing Species",85.0,49.0,42.4
+2026-12-06T15:23:23.874029+00:00,Exotics Unlimited,exotics-unlimited:xenesthis-sp-blue-powder-blue-orange-bird-eater-tarantula-4-4-5-female,"Xenesthis sp. 'Blue' (Powder Blue & Orange Bird Eater Tarantula) 4-4.5"" FEMALE",1200.0,1500.0,25.0
+2026-12-06T15:23:23.874029+00:00,Exotics Unlimited,exotics-unlimited:heteropoda-venatoria-tropical-huntsman-spider-0-125,"Heteropoda venatoria (Tropical Huntsman Spider) 1/8""",35.0,20.0,42.9
+2026-12-06T15:23:23.874029+00:00,Exotics Unlimited,exotics-unlimited:heteropoda-boiei-lichen-huntsman-spider-0-25,"Heteropoda boiei (Lichen Huntsman Spider) 0.25""",50.0,35.0,30.0
+2026-12-06T15:23:23.874029+00:00,Exotics Unlimited,exotics-unlimited:heteropoda-pingtungensis-taiwan-orange-huntsman-0-25,"Heteropoda pingtungensis (Taiwan Orange Huntsman Spider) 0.5""",35.0,20.0,42.9
+2026-12-06T15:23:23.874029+00:00,Ty Dye Exotics,ty-dye-exotics:scolopendra-sp-ruby-red-hispaniolan-red-giant-centipede-massive-caribbean-species-live-arrival-guarantee,Scolopendra sp Ruby Red – Hispaniolan Red Giant Centipede | Massive Caribbean Species | Live Arrival Guarantee,94.99,99.99,5.3
+2026-12-06T15:23:23.874029+00:00,Bee Built,bee-built:mason-bee-bundle,Mason Bee Starter Bundle,100.0,95.0,5.0
+2026-12-06T15:23:23.874029+00:00,Bee Built,bee-built:tools-of-the-trade,Beekeeper's Toolkit Bundle,60.0,85.0,41.7
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-mary,Regal Jumping Spider “Mary”,95.0,75.0,21.1
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-luna,Regal Jumping Spider “Luna”,95.0,75.0,21.1
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:female-regal-jumping-spider-haze,Regal Jumping Spider “Haze”,75.0,95.0,26.7
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-vixen,Regal Jumping Spider “Vixen”,75.0,95.0,26.7
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-matilda,"Regal Jumping Spider ""Matilda""",95.0,75.0,21.1
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-wafer,"Regal Jumping Spider ""Wafer""",95.0,75.0,21.1
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-mira,"Regal Jumping Spider ""Mira""",95.0,75.0,21.1
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-tangerine,"Regal Jumping Spider ""Tangerine""",75.0,95.0,26.7
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-mango-puff,"Regal Jumping Spider ""Mango Puff""",75.0,95.0,26.7
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-fireball,"Regal Jumping Spider ""Fireball""",75.0,95.0,26.7
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-cello,"Regal Jumping Spider ""Cello""",95.0,75.0,21.1
+2026-12-06T15:23:23.874029+00:00,Exotics Source,exotics-source:regal-jumping-spider-watermelon-for-sale,"Regal Jumping Spider ""Watermelon""",95.0,75.0,21.1
+2026-12-06T15:23:23.874029+00:00,Spider Shoppe,spider-shoppe:aphonopelma-paloma-paloma-dwarf,Aphonopelma paloma (Paloma Dwarf),78.0,88.0,12.8
+2026-12-06T15:23:23.874029+00:00,US Invertebrate LLC,us-invertebrate:herpcut-acrylic-enclosure,Herpcult Acrylic Enclosure,18.0,20.0,11.1
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:west-indian-leopard-gecko-fuscus,West Indian Leopard Gecko Fuscus,44.95,47.95,6.7
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:suriname-toad-pipa-pipa,Suriname Toad Pipa pipa,44.95,47.95,6.7
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:zero-bearded-dragon-for-sale,Zero Bearded Dragons,209.95,239.95,14.3
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:yellow-quince-monitors,Yellow Monitors,529.95,489.95,7.5
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:true-dwarf-caimans-for-sale,Dwarf Caimans,394.95,419.95,6.3
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:smooth-front-caiman,Smooth Front Dwarf Caimans,349.95,429.95,22.9
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:aru-green-tree-pythons-1,Aru Green Tree Pythons,649.0,695.0,7.1
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:argus-monitors-1,Argus Monitors,499.0,449.95,9.8
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:rainbow-jackson-chameleons,Rainbow Jackson Chameleons,84.95,89.95,5.9
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:scarlet-kingsnakes,Scarlet Kingsnakes,189.95,229.95,21.1
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:white-lip-pythons,White Lip Pythons,469.95,439.95,6.4
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:peach-throat-monitors,Peach Throat Monitors,429.95,329.95,23.3
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:yellow-rat-snake,Yellow Rat Snake,79.95,64.95,18.8
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:flying-gecko,Flying Geckos (kuhli),39.95,34.95,12.5
+2026-12-06T15:23:23.874029+00:00,Big Apple Herp,big-apple-herp:jayapura-green-tree-pythons,Jayapura Green Tree Pythons,899.95,799.95,11.1
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:perfect-pinstripe-crested-gecko-11326-07,Perfect Pinstripe Crested Gecko (#11326-07),149.99,299.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:phantom-lilly-white-crested-gecko-11326-06,Phantom Lilly White Crested Gecko (#11326-06),149.99,299.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:orange-creamscile-lilly-white-crested-gecko-11326-05,Orange Creamscile Lilly White Crested Gecko (#11326-05),149.99,299.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:red-cappuccino-crested-gecko-11326-01,Red Cappuccino Crested Gecko (#11326-01),124.99,249.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:red-dalmatian-crested-gecko-female-11526-22,Red Dalmatian Crested Gecko Female (#11526-22),149.99,299.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:frappuccino-crested-gecko-female-11526-21,Frappuccino Crested Gecko Female (#11526-21),374.99,749.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:frappuccino-crested-gecko-female-11526-20,Frappuccino Crested Gecko Female (#11526-20),374.99,749.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:frappuccino-crested-gecko-male-11526-19,Frappuccino Crested Gecko Male (#11526-19),374.99,749.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:frappuccino-crested-gecko-male-11526-18,Frappuccino Crested Gecko Male (#11526-18),374.99,749.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:orange-phantom-frappuccino-crested-gecko-male-11526-17,Orange Phantom Frappuccino Crested Gecko Male (#11526-17),374.99,749.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:cappuccino-crested-gecko-male-11526-16,Cappuccino Crested Gecko Male (#11526-16),99.99,199.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:red-cappuccino-crested-gecko-female-11526-15,Tangerine Cappuccino Crested Gecko Female (#11526-15),199.99,399.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:red-cappuccino-crested-gecko-female-11526-14,Tangerine Cappuccino Crested Gecko Female (#11526-14),199.99,399.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:tri-color-lilly-white-crested-gecko-female-11526-12,Red Tri-Color Lilly White Crested Gecko Female (#11526-12),199.99,399.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:red-patternless-crested-gecko-female-11526-10,Red Patternless Crested Gecko Female (#11526-10),149.99,299.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:citrus-phantom-pin-crested-gecko-female-11526-08,Citrus Phantom Pin Crested Gecko Female (#11526-08),99.99,199.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:olive-pinstripe-crested-gecko-female-11526-07,Olive Emptyback Pinstripe Crested Gecko Female (#11526-07),174.99,349.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:pink-phantom-lilly-white-crested-gecko-male-11526-05,Pink Phantom Lilly White Crested Gecko Male (#11526-05),174.99,349.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:quadstripe-crested-gecko-female-11526-04,Emptyback Quadstripe Crested Gecko Female (#11526-04),149.99,299.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:red-lilly-white-crested-gecko-11326-02,Red Lilly White Crested Gecko (#11326-02),199.99,399.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:pinstripe-adult-female-crested-gecko-11526-02,Emptyback Quadstripe Pinstripe Crested Gecko Female (#11526-02),149.99,299.99,100.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:emerald-tree-boa,'25 CBB Northern Emerald Tree Boa - Female,1799.99,1299.99,27.8
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:red-monster-bearded-dragon-baby,Red Monster Bearded Dragon Baby,749.99,499.99,33.3
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:frappuccino-crested-gecko-baby,Frappuccino Crested Gecko Baby,124.99,199.99,60.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:baby-lilly-white-crested-gecko-for-sale,Lilly White Crested Gecko Baby,62.49,99.99,60.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:cappuccino-crested-gecko-2-for-sale,Cappuccino Crested Gecko Baby,49.99,59.99,20.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:high-end-crested-gecko-baby-for-sale,Premium Crested Gecko Baby,24.99,39.99,60.0
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:amazon-milk-frog-for-sale,Amazon Milk Frog,69.99,89.99,28.6
+2026-12-06T15:23:23.874029+00:00,Imperial Reptiles,imperial-reptiles:trio-santa-isabel-phantasmal-posion-dart-frog-epipedobates-anthonyi-for-sale,Santa Isabel Phantasmal Posion Dart Frog (Epipedobates anthonyi),22.49,29.99,33.3
+2026-12-06T15:23:23.874029+00:00,Frognose Exotics,frognose-exotics:captive-bred-black-gold-gigantea,Scolopendra gigantea,749.99,499.99,33.3
+2026-12-06T15:23:23.874029+00:00,Grow Organic,grow-organic:red-cowpeas-raw-lb,Red Cowpeas - Raw Seed (lb),4.99,3.99,20.0
+2026-12-06T15:23:23.874029+00:00,Grow Organic,grow-organic:mustard-mix-lb,Peaceful Valley Mustard Mix - Seed (lb),5.99,6.99,16.7
+2026-12-06T15:23:23.874029+00:00,Grow Organic,grow-organic:veggie-mix-8-5-0-5-5-lb-bag-bugs,Veggie Mix 8-5-0.5 (5 lb bag),13.49,10.49,22.2
+2026-12-06T15:23:23.874029+00:00,Grow Organic,grow-organic:organic-purple-violet-seed-potatoes-lb,Organic Purple Violet Seed Potato (lb),6.39,7.39,15.6
