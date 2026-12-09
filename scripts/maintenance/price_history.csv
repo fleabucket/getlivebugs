@@ -7576,3 +7576,52 @@ timestamp,supplier,product_id,product_name,old_price,new_price,change_pct
 2026-12-06T15:23:23.874029+00:00,Grow Organic,grow-organic:mustard-mix-lb,Peaceful Valley Mustard Mix - Seed (lb),5.99,6.99,16.7
 2026-12-06T15:23:23.874029+00:00,Grow Organic,grow-organic:veggie-mix-8-5-0-5-5-lb-bag-bugs,Veggie Mix 8-5-0.5 (5 lb bag),13.49,10.49,22.2
 2026-12-06T15:23:23.874029+00:00,Grow Organic,grow-organic:organic-purple-violet-seed-potatoes-lb,Organic Purple Violet Seed Potato (lb),6.39,7.39,15.6
+2026-12-09T20:11:10.122505+00:00,The Defiant Forest,the-defiant-forest:colombian-purple-and-gold-tarantula-spinosatibiapalpus-sp,"Colombian Purple and Gold Tarantula, Spinosatibiapalpus - Terrestrial Species",58.0,56.0,3.4
+2026-12-09T20:11:10.122505+00:00,The Defiant Forest,the-defiant-forest:spotted-white-tree-millipede-anadenobolus-arboreus-gundlachi-yellow-leg-antennae-variant-captive-bred,"Spotted White Tree Millipede Yellow Leg and Antennae, Anadenobolus arboreus gundlachi - Captive Bred",32.5,36.0,10.8
+2026-12-09T20:11:10.122505+00:00,The Defiant Forest,the-defiant-forest:spotted-white-tree-millipede-anadenobolus-arboreus-gunlachi-black-leg-variant-captive-bred,Spotted White Tree Millipede Black Leg and Antennae | Anadenobolus arboreus gundlachi,27.0,36.0,33.3
+2026-12-09T20:11:10.122505+00:00,Crown Bees,crown-bees:100-plants-to-feed-the-bees,100 Plants to Feed the Bees,12.95,16.95,30.9
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:phormingochilus-sp-sabah-red-sabah-red-earth-tiger-tarantula,"Phormingochilus sp. Sabah Red (Sabah Red Earth Tiger Tarantula)  about 1 1/4"" - 1 1/2""",49.0,65.0,32.7
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:avicularia-pinktoe-tarantula,"Avicularia avicularia (M1 Pinktoe Tarantula) about 3/4"" - 1""",24.0,29.0,20.8
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:phormingochilus-arboricola-borneo-black-tarantula-juvenile,"Phormingochilus arboricola (Borneo Black) Tarantula about  3/4"" - 1""",29.0,45.0,55.2
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:aphonopelma-gabeli-chiricahua-grey-tarantula-about-1-3-1-2,"Aphonopelma gabeli  (Chiricahua Grey, Carlsbad green Tarantula) about  1/4"" - 1/3""",15.0,29.0,93.3
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:grammostola-pulchripes-chaco-golden-knee-tarantula-beginner,"Grammostola pulchripes (Chaco Golden Knee Tarantula) about 1/2"" - 3/4""",19.0,22.0,15.8
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:pterinopelma-sazimai-iridescent-blue-tarantula-for-sale,"Lasiocyano sazimai  (Iridescent Blue Tarantula) about 1/3"" - 1/2""",17.0,25.0,47.1
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:pumpkin-picking-sale-hapalopus-colombia-pumpkin-patch-tarantula-for-sale,"Hapalopus formosus ""Large"" (Pumpkin Patch) about 1/4""",21.0,29.0,38.1
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:omothymus-violaceopes-singapore-blue-tarantula-for-sale,"Omothymus violaceopes (Singapore Blue Tarantula) about 1"" - 1 1/4""",24.0,34.0,41.7
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:grammostola-rosea-chilean-rose-tarantula-for-sale,"Grammostola rosea RCF (Chilean Rose Tarantula) Red Color Form about  3/4"" - 1""",39.0,65.0,66.7
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:brachypelma-auratum-mexican-flame-knee,"Brachypelma auratum (Mexican Flame Knee Tarantula) about 1/2""",62.0,55.0,11.3
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:psalmopoeus-cambridgei-trinidad-chevron-tarantula-for-sale,"Psalmopoeus cambridgei  (Trinidad Chevron Tarantula) about 1/2"" - 1""",15.0,25.0,66.7
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:psalmopoeus-victori-tarantula-for-sale,"Psalmopoeus victori (Darth Maul Tarantula) about 1 1/2"" - 2""",55.0,65.0,18.2
+2026-12-09T20:11:10.122505+00:00,Fear Not Tarantulas,fear-not-tarantulas:hapalopus-guerilla-tarantula-for-sale,"Hapalopus guerreroi (Speckle Patch Guerilla Tarantula) about 1/3"" - 1/2""",25.0,35.0,40.0
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-sienna,Regal Jumping Spider “Sienna”,95.0,75.0,21.1
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-hex,"Regal Jumping Spider ""Hex""",95.0,75.0,21.1
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-cotton,"Regal Jumping Spider ""Cotton""",95.0,75.0,21.1
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-fantasy,"Regal Jumping Spider ""Fantasy""",95.0,75.0,21.1
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-sundae,"Regal Jumping Spider ""Sundae""",75.0,95.0,26.7
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-melody,"Regal Jumping Spider ""Melody""",75.0,95.0,26.7
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-vera,Regal Jumping Spider “Vera”,95.0,75.0,21.1
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-coco,"Regal Jumping Spider ""Coco""",75.0,95.0,26.7
+2026-12-09T20:11:10.122505+00:00,Exotics Source,exotics-source:regal-jumping-spider-squash,"Regal Jumping Spider ""Squash""",95.0,75.0,21.1
+2026-12-09T20:11:10.122505+00:00,Spider Shoppe,spider-shoppe:whites-tree-frog-litoria-caerulea,Whites Tree Frog (Litoria caerulea),98.0,128.0,30.6
+2026-12-09T20:11:10.122505+00:00,US Invertebrate LLC,us-invertebrate:asbolus-desert-beetle-top-layer-only,Asbolus / Desert Beetle Top layer only Substrate,14.0,16.0,14.3
+2026-12-09T20:11:10.122505+00:00,US Invertebrate LLC,us-invertebrate:mistking,Mistking,179.99,199.99,11.1
+2026-12-09T20:11:10.122505+00:00,Micro Wilderness,micro-wilderness:caribena-versicolor,Caribena versicolor - Unsexed - Antilles Pinktoe Tarantula,229.99,179.99,21.7
+2026-12-09T20:11:10.122505+00:00,Buddha Bugs,buddha-bugs:cristarmadillidium-muricatum-spanish-spiny-pineapple-isopod-for-sale,Cristarmadillidium muricatum (Spanish spiny pill woodlouse),35.0,40.0,14.3
+2026-12-09T20:11:10.122505+00:00,Buddha Bugs,buddha-bugs:cubaris-sp-white-shark-for-sale,Cubaris sp. 'white shark',25.0,30.0,20.0
+2026-12-09T20:11:10.122505+00:00,Buddha Bugs,buddha-bugs:lasiodora-parahybana-salmon-pink-bird-eater-tarantula-for-sale,Lasiodora parahybana (salmon pink bird-eating tarantula),50.0,20.0,60.0
+2026-12-09T20:11:10.122505+00:00,Buddha Bugs,buddha-bugs:chromatopelma-cyaneopubescens-green-bottle-blue-tarantula-for-sale,"Chromatopelma cyaneopubescens (green bottle blue tarantula) 0.75""",65.0,70.0,7.7
+2026-12-09T20:11:10.122505+00:00,Buddha Bugs,buddha-bugs:acanthoscurria-geniculata-brazilian-giant-white-knee-for-sale,"Acanthoscurria geniculata (Brazilian giant white knee tarantula) 0.33""-0.5""",35.0,20.0,42.9
+2026-12-09T20:11:10.122505+00:00,Big Apple Herp,big-apple-herp:red-iguanas,CB El Salvador Red Iguanas,67.95,69.95,2.9
+2026-12-09T20:11:10.122505+00:00,Big Apple Herp,big-apple-herp:pink-toe-tarantulas,Pink Toe Tarantulas,29.0,34.95,20.5
+2026-12-09T20:11:10.122505+00:00,Big Apple Herp,big-apple-herp:goliath-bird-eating,Goliath Bird Eating Tarantula,99.95,144.95,45.0
+2026-12-09T20:11:10.122505+00:00,James' Beetle Farm,james-beetle-farm:goliathus-regius-goliathus-regius,Regal Goliath Beetle (Goliathus regius),29.99,49.99,66.7
+2026-12-09T20:11:10.122505+00:00,Coast2Coast Beetles,coast2coast-beetles:cyclommatus-metallifer-l1-l2-larvae,Cyclommatus metallifer finae (Metallic Stag Beetle),20.0,10.0,50.0
+2026-12-09T20:11:10.122505+00:00,Imperial Reptiles,imperial-reptiles:hermanns-tortoise-for-sale,Hermann’s Tortoise Baby,239.99,249.99,4.2
+2026-12-09T20:11:10.122505+00:00,Pangea Reptile,pangea-reptile:bulk-wholesale-cork-bark-mixed-flats-and-rounds,Cork Bark by the Pound - Mixed Flats and Rounds,89.9,159.8,77.8
+2026-12-09T20:11:10.122505+00:00,Pangea Reptile,pangea-reptile:bulk-wholesale-cork-bark-rounds,Cork Bark by the Pound - Large Rounds,89.9,159.8,77.8
+2026-12-09T20:11:10.122505+00:00,Pangea Reptile,pangea-reptile:bulk-wholesale-cork-bark-flats,Cork Bark by the Pound - Flats,89.9,159.8,77.8
+2026-12-09T20:11:10.122505+00:00,Grow Organic,grow-organic:sawdust-spawn-thumb-press-log-inoculation-tool,Sawdust Spawn Thumb Press Log Inoculation Tool,43.99,49.99,13.6
+2026-12-09T20:11:10.122505+00:00,AntGear,antgear:novomessor-cockerelli,Desert Long-Legged Ants (Novomessor cockerelli),64.99,49.99,23.1
+2026-12-09T20:11:10.122505+00:00,AntGear,antgear:pogonomyrmex-barbatus,Red Harvester Ant (Pogonomyrmex barbatus),64.99,34.99,46.2
+2026-12-09T20:11:10.122505+00:00,AntGear,antgear:pogo-occidentalis,Western Harvester Ants (Pogonomyrmex occidentalis),59.99,44.99,25.0
+2026-12-09T20:11:10.122505+00:00,AntGear,antgear:pogonomyrmex-rugosus,Rough Harvester Ant (Pogonomyrmex rugosus),54.99,34.99,36.4
