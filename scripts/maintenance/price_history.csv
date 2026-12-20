@@ -7882,3 +7882,114 @@ timestamp,supplier,product_id,product_name,old_price,new_price,change_pct
 2026-12-16T16:49:54.014140+00:00,Sagebrush Butterflies,sagebrush-butterflies:wing-refrigerator-magnet,Wing Refrigerator Magnet,7.0,19.0,171.4
 2026-12-16T16:49:54.014140+00:00,AntGear,antgear:harvester-kit,"Harvester Ant Starter Kit, With or Without Live Ants",119.99,129.99,8.3
 2026-12-16T16:49:54.014140+00:00,AntGear,antgear:pogo-occidentalis,Western Harvester Ants (Pogonomyrmex occidentalis),44.99,49.99,11.1
+2026-12-20T11:46:51.427774+00:00,The Defiant Forest,the-defiant-forest:purple-ivory-millipedes-chicobolus-spinigerus-captive-bred,"Purple Ivory Millipedes, Chicobolus spinigerus | Captive Bred",30.0,20.0,33.3
+2026-12-20T11:46:51.427774+00:00,The Defiant Forest,the-defiant-forest:giant-vietnamese-red-leg-tree-millipede-balustreptus-falcatus-wild-stock,"Giant Vietnamese Red Leg Tree Millipede, Balustreptus falcatus AKA Red Ghost Rider | Wild Stock",79.0,85.0,7.6
+2026-12-20T11:46:51.427774+00:00,The Defiant Forest,the-defiant-forest:vietnamese-giant-flame-leg-millipede-alienostreptus-bicoloripes,"Giant Vietnamese Flame Leg Millipede, Alienostreptus bicoloripes - AKA Inferno Ghost Rider | Wild Stock",75.0,85.0,13.3
+2026-12-20T11:46:51.427774+00:00,The Defiant Forest,the-defiant-forest:giant-strawberry-blonde-millipede-narceus-americanus-captive-bred,"Giant Strawberry Blonde Millipede, Narceus americanus - Captive Bred",27.0,20.0,25.9
+2026-12-20T11:46:51.427774+00:00,Exotics Unlimited,exotics-unlimited:theraphosinae-sp-cristobal,"Theraphosinae sp. 'Cristobal' Tarantula 0.33-0.5""",45.0,75.0,66.7
+2026-12-20T11:46:51.427774+00:00,Exotics Unlimited,exotics-unlimited:ephebopus-cyanognathus-blue-fang-tarantula-for-sale,"Ephebopus cyanognathus (Blue Fang Tarantula) 0.75-1""",85.0,60.0,29.4
+2026-12-20T11:46:51.427774+00:00,Exotics Unlimited,exotics-unlimited:homoeomma-chilense-chilean-flame-tarantula-0-5-well-established-spiderlings,"Homoeomma chilense (Chilean Flame Tarantula) 0.5""",125.0,99.0,20.8
+2026-12-20T11:46:51.427774+00:00,Exotics Unlimited,exotics-unlimited:euathlus-manicata-black-chilean-black-flame-tarantula-0-5-0-75,"Euathlus manicata ""Black"" (Chilean Black Flame Tarantula) 0.5-0.75""",175.0,139.0,20.6
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:phormictopus-sp-dominican-purple-dominican-purple-birdeater-tarantula-stunning-caribbean-species-live-arrival-guarantee,"Phormictopus sp. ""Dominican Purple"" – Dominican Purple Birdeater Tarantula | Stunning Caribbean Species | Live Arrival Guarantee",43.69,48.93,12.0
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:ephebopus-cyanognathus-blue-fang-skeleton-tarantula-stunning-blue-chelicerae-live-arrival-guarantee,Ephebopus cyanognathus – Blue Fang Skeleton Tarantula | Stunning Blue Chelicerae | Live Arrival Guarantee,54.99,74.29,35.1
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:haploclastus-devamatha-psychadelic-earth-tiger,Cilantica devamatha – Psychedelic Earth Tiger Tarantula | Stunning Psychedelic Colors | Live Arrival Guarantee,97.89,98.99,1.1
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:phormingochilus-sp-sabah-red-crimson-purple-bat-eater-tarantula-rare-malaysian-species-live-arrival-guarantee,Phormingochilus sp Sabah Red – Crimson Purple Bat Eater Tarantula | Rare Malaysian Species | Live Arrival Guarantee,54.32,93.39,71.9
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:lasiocyano-sazimai-brazilian-blue-tarantula-sapphire-terrestrial-beauty-live-arrival-guarantee,Lasiocyano sazimai – Brazilian Blue Tarantula | Sapphire Terrestrial Beauty | Live Arrival Guarantee,18.98,26.59,40.1
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:xenesthis-intermedia-amazon-blue-bloom-tarantula-rare-birdeater-species-live-arrival-guarantee,Xenesthis intermedia – Amazon Blue Bloom Tarantula | Rare Birdeater Species | Live Arrival Guarantee,121.29,104.79,13.6
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:theraphosa-stirmi-burgundy-goliath-birdeater-massive-new-world-species-live-arrival-guarantee,Theraphosa stirmi – Burgundy Goliath Birdeater | Massive New World Species | Live Arrival Guarantee,89.99,97.79,8.7
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:grammostola-pulchripes-chaco-golden-knee-tarantula-for-sale-live-arrival-guarantee,Grammostola pulchripes - Chaco Golden Knee Tarantula for Sale | Live Arrival Guarantee,36.29,34.24,5.6
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:davus-sp-panama-lava-spider-tarantula-for-sale-live-arrival-guarantee,Davus sp Panama - Lava Spider Tarantula for Sale | Live Arrival Guarantee,118.79,88.79,25.3
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:melopoeus-lividus-cobalt-blue-tarantula-live-arrival-guarantee,Melopoeus lividus – Cobalt Blue Tarantula (Cyriopagopus lividus) | Electric Blue Old World Fossorial | Live Arrival Guarantee,36.99,24.89,32.7
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:avicularia-purpurea-purple-pink-toe-tarantula-for-sale-live-arrival-guarantee,Avicularia purpurea - Purple Pink Toe Tarantula for Sale | Live Arrival Guarantee,58.29,56.76,2.6
+2026-12-20T11:46:51.427774+00:00,Ty Dye Exotics,ty-dye-exotics:phormingochilus-sp-rufus-317,Aspinochilus rufus - Peach Earth Tiger Tarantula for Sale | Live Arrival Guarantee,37.99,33.95,10.6
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:pterinochilus-murinus-dcf-kigoma-tarantula-special,"Pterinochilus murinus (DCF) Kigoma Tarantula Very rare!  Beautiful coloration! about 1/2"" - 3/4""",37.0,42.0,13.5
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:psalmopoeus-irminia-venezuelan-suntiger-tarantula-1,"Psalmopoeus irminia (Venezuelan Suntiger Tarantula) about 1/2"" - 3/4""",35.0,42.0,20.0
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:thrixopelma-golden-blue-peruvian-gold-blue-tarantula-for-sale,"Thrixopelma sp. Golden Blue (Peruvian Gold & Blue Tarantula) almost 1/2""",75.0,125.0,66.7
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:tailless-whip-spider-phrynus-marginemaculatus-for-sale,"Tailless Whip Spider / Scorpion (Phrynus marginemaculatus) around 1""",39.0,42.0,7.7
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:bonnetina-tanzeri-papalutlensis-tarantula-for-sale,"Bonnetina tanzeri Tarantula about 1/3"" - 1/2""",45.0,49.0,8.9
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:aphonopelma-seemanni-costa-rican-zebra-stripe-knee-tarantula-2,"Aphonopelma seemanni (Costa Rican Zebra, Stripe Knee Tarantula) about  1/2"" - 3/4""",39.0,45.0,15.4
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:avicularia-pinktoe-tarantula,"Avicularia avicularia (M1 Pinktoe Tarantula) about 3/4"" - 1""",42.0,45.0,7.1
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:aphonopelma-gabeli-chiricahua-grey-tarantula-about-1-3-1-2,"Aphonopelma gabeli  (Chiricahua Grey, Carlsbad green Tarantula) about  1/4"" - 1/3""",32.0,42.0,31.2
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:heterometrus-silenus-asian-forest-scorpion,"Heterometrus spinifer (Asian Forest Scorpion) about 1""",35.0,45.0,28.6
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:grammostola-pulchripes-chaco-golden-knee-tarantula-beginner,"Grammostola pulchripes (Chaco Golden Knee Tarantula) about 1/2"" - 3/4""",35.0,45.0,28.6
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:cyriocosmus-leetzi-columbian-dwarf-tarantula,"Cyriocosmus leetzi (Columbian Dwarf Tarantula) about 1/4""",39.0,42.0,7.7
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:neischnocolus-panamanus-tarantula-for-sale,"Neischnocolus panamanus (Panama Dwarf) about 1/8""",39.0,45.0,15.4
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:heterothele-villosella-tanzanian-chestnut-baboon-tarantula-2,"Heterothele villosella (Tanzanian Chestnut Baboon Tarantula) a beautiful dwarf at or near 1/2""",39.0,42.0,7.7
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:pterinopelma-sazimai-iridescent-blue-tarantula-for-sale,"Lasiocyano sazimai  (Iridescent Blue Tarantula) about 1/3"" - 1/2""",35.0,42.0,20.0
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:lasiodora-klugi-bahia-scarlet-tarantula-for-sale,"Lasiodora klugi (Bahia Scarlet Tarantula) about 1/2""",42.0,45.0,7.1
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:euthycaelus-colonica-venezuela-orange-tarantula,"Euthycaelus colonica (Venezuela Orange & Bronze Tarantula) about  1/3"" - 1/2""",35.0,42.0,20.0
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:tliltocatl-albopilosus-curlyhair-tarantula-brachypelma-1,"Tliltocatl albopilosus (Curlyhair Tarantula) about 1/3"" - 1/2""",23.0,35.0,52.2
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:heteroscodra-maculata-togo-starburst-tarantula-for-sale,"Heteroscodra maculata (Togo Starburst Tarantula) about 1/2""",42.0,45.0,7.1
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:psalmopoeus-reduncus-costa-rican-orange-mouth-tarantula-1,"Psalmopoeus reduncus (Costa Rican Orange Mouth Tarantula) about 3/4"" - 1""",39.0,42.0,7.7
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:harpactira-pulchripes-golden-blue-leg-baboon-tarantula-for-sale,"Harpactira pulchripes (Golden Blue Leg Baboon Tarantula) about 3/4"" - 1""",45.0,49.0,8.9
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:pterinochilus-lugardi-fort-hall-baboon-tarantula-for-sale,"Pterinochilus lugardi (Fort Hall Baboon Tarantula) about  3/4"" - 1""",39.0,42.0,7.7
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:lasiodora-parahybana-brazilian-salmon-pink-birdeater-tarantula,"Lasiodora parahybana - (Brazilian Salmon Pink Birdeater Tarantula) about 1/3"" - 1/2""",35.0,39.0,11.4
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:chilobrachys-sp-prachuap-khiri-khan-tarantula-for-sale,"Chilobrachys sp. ""Prachuap Khiri Khan"" about 1"" - 1 1/4""",42.0,45.0,7.1
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:chilobrachys-huahini-asian-fawn-tarantula-small,"Chilobrachys huahini (Asian Fawn Tarantula) about 1"" - 1 1/4""",35.0,42.0,20.0
+2026-12-20T11:46:51.427774+00:00,Fear Not Tarantulas,fear-not-tarantulas:fear-not-flats-spiderling-studio-habitat-for-sale,"Fear Not Flats Spiderling Studio 4"" Tall x 2""  Good for spiderlings that are about 1/2"" to about 1"" Shipped ONLY with the purchase of a tarantula. LIMIT OF 2 PER SHIPMENT!! *see further habitat restrictions in description",14.99,16.0,6.7
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-emily,Regal Jumping Spider “Emily”,95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-batty,Regal Jumping Spider “Batty”,95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-baja,"Regal Jumping Spider ""Baja”",75.0,95.0,26.7
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-marley,"Regal Jumping Spider ""Marley""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-apricot-leaf,Regal Jumping Spider “Apricot Leaf”,75.0,95.0,26.7
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-tart,"Regal Jumping Spider ""Tart""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-jupiter,"Regal Jumping Spider ""Jupiter""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-tropicana-poison,Regal Jumping Spider “Tropicana Poison”,75.0,95.0,26.7
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-cranberry-for-sale,"Regal Jumping Spider ""Cranberry""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-ember,"Regal Jumping Spider ""Ember""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-juniper,"Regal Jumping Spider ""Juniper""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-wine,"Regal Jumping Spider ""Wine""",75.0,95.0,26.7
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-jamba,"Regal Jumping Spider ""Jamba""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-champagne-for-sale,"Regal Jumping Spider ""Champagne""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-fruit,"Regal Jumping Spider ""Fruit""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-plum,"Regal Jumping Spider ""Plum""",75.0,95.0,26.7
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-dragon-fruit,"Regal Jumping Spider ""Dragon Fruit""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Exotics Source,exotics-source:regal-jumping-spider-strawberry,"Regal Jumping Spider ""Strawberry""",95.0,75.0,21.1
+2026-12-20T11:46:51.427774+00:00,Spider Shoppe,spider-shoppe:zoo-med-tropical-uvb-heat-lighting-kit,Zoo Med UVB & Heat Lighting Kit,56.98,69.98,22.8
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:bee-licious-bee-bait-3-pack-1,Bee-Licious Bee Bait 3 Pack,37.99,41.99,10.5
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:shake-shield-no-see-ums-repellent-body-mist-copy-1,Shake + Shield No-See-Ums Repellent – Body Mist,6.99,9.99,42.9
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:combo-2-2-ultimate-pro-carpenter-bee-traps-with-bee-vault-and-1-bee-licious-bee-bait-copy,COMBO #2 - 2 Ultimate Pro Carpenter Bee Traps with Bee Vault and 1 Bee-Licious Bee Bait,61.99,69.99,12.9
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:combo-1-1-ultimate-pro-carpenter-bee-trap-with-bee-vault-and-1-bee-licious-bee-bait-copy,COMBO #1 - 1 Ultimate Pro Carpenter Bee Trap with Bee Vault and 1 Bee-Licious Bee Bait,41.99,42.99,2.4
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:ultimate-pro-carpenter-bee-trap-with-bee-vault-and-extra-large-external-receptacle-copy-2,"Ultimate Pro, Carpenter Bee Trap with Bee Vault and Extra Large External Receptacle",27.99,29.99,7.1
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:shake-shield-insect-repellent-body-mist-copy-1,Shake + Shield Insect Repellent – Body Mist,6.99,9.99,42.9
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:bee-licious-bee-bait-2-pack,Bee-Licious Bee Bait 2 Pack,27.99,28.99,3.6
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:ultimate-pro-black-roof-carpenter-bee-trap-with-bee-vault-and-extra-large-external-receptacle,"Ultimate Pro with Color Roof, Carpenter Bee Trap with Bee Vault and Extra Large External Receptacle",29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:carpenter-bee-turbo-trap-happy-house-natural,Carpenter Bee Turbo Trap Happy House with Bee Vault - Natural Roof,29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:carpenter-bee-turbo-trap-happy-house-black,Carpenter Bee Turbo Trap Happy House with Bee Vault - Black Roof,29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:carpenter-bee-turbo-trap-white,Carpenter Bee Turbo Trap 2.0 with Bee Vault - White Roof,29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:carpenter-bee-turbo-trap-brown,Carpenter Bee Turbo Trap 2.0 with Bee Vault - Brown roof,29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:carpenter-bee-turbo-trap-black,Carpenter Bee Turbo Trap 2.0 with Bee Vault - Black Roof,29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:carpenter-bee-turbo-trap-happy-house,Carpenter Bee Turbo Trap Happy House with Bee Vault,29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:pine-turbo-trap,Carpenter Bee Pine Turbo Trap with Bee Vault,29.99,31.99,6.7
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:bed-bug-repellent-spray,Shake + Shield Bed Bug Repellent – Room & Linen Spray,6.99,9.99,42.9
+2026-12-20T11:46:51.427774+00:00,Best Bee Brothers,best-bee-brothers:carpenter-bee-turbo-trap,Carpenter Bee Turbo Trap 2.0 with Bee Vault,27.99,29.99,7.1
+2026-12-20T11:46:51.427774+00:00,Buddha Bugs,buddha-bugs:cupiennius-coccineus-red-thighed-bromeliad-spider-for-sale,"Cupiennius coccineus (red-thighed bromeliad spider) 0.33""",30.0,40.0,33.3
+2026-12-20T11:46:51.427774+00:00,Buddha Bugs,buddha-bugs:tapinauchenius-plumipes-purple-tree-tarantula-for-sale,"Tapinauchenius plumipes (purple tree tarantula) 1""",20.0,25.0,25.0
+2026-12-20T11:46:51.427774+00:00,Big Apple Herp,big-apple-herp:nosy-be-panther,Nosy Be Panther Chameleon,189.95,589.95,210.6
+2026-12-20T11:46:51.427774+00:00,Big Apple Herp,big-apple-herp:ambilobe-panther-chameleons,Ambilobe Panther Chameleons,119.95,179.95,50.0
+2026-12-20T11:46:51.427774+00:00,Big Apple Herp,big-apple-herp:glass-frogs,Glass Frogs,39.95,42.95,7.5
+2026-12-20T11:46:51.427774+00:00,Big Apple Herp,big-apple-herp:tomato-frogs-babies,Tomato Frogs,79.95,39.95,50.0
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:xenesthis-intermedia-amazon-blue-bloom-tarantula-rare-birdeater-species-live-arrival-guarantee,Xenesthis intermedia – Amazon Blue Bloom Tarantula | Rare Birdeater Species | Live Arrival Guarantee| TDE,121.29,104.79,13.6
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:theraphosa-stirmi-burgundy-goliath-birdeater-massive-new-world-species-live-arrival-guarantee,Theraphosa stirmi – Burgundy Goliath Birdeater | Massive New World Species | Live Arrival Guarantee| TDE,89.99,97.79,8.7
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:scolopendra-gigantea-black-amazonian-giant-centipede-live-arrival-guarantee,Scolopendra gigantea 'Black' – Amazonian Giant Centipede | Live Arrival Guarantee | TDE,824.0,750.0,9.0
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:phormictopus-sp-dominican-purple-dominican-purple-birdeater-tarantula-stunning-caribbean-species-live-arrival-guarantee,"Phormictopus sp. ""Dominican Purple"" – Dominican Purple Birdeater Tarantula | Stunning Caribbean Species | Live Arrival Guarantee | TDE",43.69,48.93,12.0
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:aspinochilus-rufus-peach-earth-tiger-tarantula-for-sale-live-arrival-guarantee,Aspinochilus rufus - Peach Earth Tiger Tarantula for Sale | TDE,37.99,33.95,10.6
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:pelinobius-muticus-king-baboon-tarantula-massive-african-species-live-arrival-guarantee,Pelinobius muticus – King Baboon Tarantula | Massive African Species | TDE,39.89,49.99,25.3
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:melopoeus-lividus-cobalt-blue-tarantula-cyriopagopus-lividus-electric-blue-old-world-fossorial-live-arrival-guarantee,Melopoeus lividus – Cobalt Blue Tarantula (Cyriopagopus lividus) | Electric Blue Old World Fossorial | TDE,36.99,24.89,32.7
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:davus-sp-panama-lava-spider-tarantula-for-sale-live-arrival-guarantee,Davus sp Panama - Lava Spider Tarantula for Sale | TDE,118.79,88.79,25.3
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:avicularia-avicularia-m6-metallic-pink-toe-tarantula-shimmering-morphotype-live-arrival-guarantee,Avicularia avicularia M6 – Metallic Pink Toe Tarantula | Shimmering Morphotype | TDE,47.79,99.0,107.2
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:phormingochilus-sp-sabah-red-crimson-purple-bat-eater-tarantula-rare-malaysian-species-live-arrival-guarantee,Phormingochilus sp Sabah Red – Crimson Purple Bat Eater Tarantula | Rare Malaysian Species | TDE,54.32,93.39,71.9
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:premium-isopod-enclosure-kit-large,Premium Isopod Enclosure Kit - Large,199.95,224.95,12.5
+2026-12-20T11:46:51.427774+00:00,The Bio Dude,the-bio-dude:premium-isopod-enclosure-kit,Premium Isopod Enclosure Kit - Medium,99.95,104.95,5.0
+2026-12-20T11:46:51.427774+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:cecropia-moth-cocoons,Cecropia Moth Cocoon,50.0,18.18,63.6
+2026-12-20T11:46:51.427774+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-pipevine-swallowtail-chrysalis,(Single) Pipevine Swallowtail Chrysalis,20.0,10.0,50.0
+2026-12-20T11:46:51.427774+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-giant-swallowtail-chrysalis,(Single) Giant Swallowtail Chrysalis,20.0,10.0,50.0
+2026-12-20T11:46:51.427774+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-io-moth-pupae,(Single) Io Moth Pupae,15.0,20.0,33.3
+2026-12-20T11:46:51.427774+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-tiger-swallowtail-chrysalis,(Single) Tiger Swallowtail Chrysalis,20.0,10.0,50.0
+2026-12-20T11:46:51.427774+00:00,Sagebrush Butterflies,sagebrush-butterflies:white-lined-sphinx-moth-hummingbird-moth-eggs-live-moth-eggs,White Lined Sphinx Moth (Hummingbird Moth) EGGS -- LIVE Moth eggs,15.0,16.0,6.7
+2026-12-20T11:46:51.427774+00:00,Sagebrush Butterflies,sagebrush-butterflies:polyphemus-silkmoth-eggs-live-moth-eggs,Polyphemus Silk Moth EGGS -- LIVE Moth eggs,15.0,18.0,20.0
+2026-12-20T11:46:51.427774+00:00,Sagebrush Butterflies,sagebrush-butterflies:wing-refrigerator-magnet,Wing Refrigerator Magnet,19.0,15.0,21.1
+2026-12-20T11:46:51.427774+00:00,AntGear,antgear:sand-dropseed-for-harvester-ants,Sand Dropseed for Seed Eating Ants,2.99,4.99,66.9
+2026-12-20T11:46:51.427774+00:00,AntGear,antgear:bluegrass-seeds-for-harvester-ants,Bluegrass Seeds for Harvester Ants,4.99,5.99,20.0
+2026-12-20T11:46:51.427774+00:00,AntGear,antgear:dandelion-seeds-for-harvester-ants,Dandelion Seeds for Harvester Ants,9.99,12.99,30.0
+2026-12-20T11:46:51.427774+00:00,AntGear,antgear:zoo-med-reptile-heat-cable-15-watts-11-5-feet,Zoo Med Repti Heat Cable,24.99,22.99,8.0
