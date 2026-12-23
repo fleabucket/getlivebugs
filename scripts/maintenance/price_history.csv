@@ -7993,3 +7993,57 @@ timestamp,supplier,product_id,product_name,old_price,new_price,change_pct
 2026-12-20T11:46:51.427774+00:00,AntGear,antgear:bluegrass-seeds-for-harvester-ants,Bluegrass Seeds for Harvester Ants,4.99,5.99,20.0
 2026-12-20T11:46:51.427774+00:00,AntGear,antgear:dandelion-seeds-for-harvester-ants,Dandelion Seeds for Harvester Ants,9.99,12.99,30.0
 2026-12-20T11:46:51.427774+00:00,AntGear,antgear:zoo-med-reptile-heat-cable-15-watts-11-5-feet,Zoo Med Repti Heat Cable,24.99,22.99,8.0
+2026-12-23T13:18:19.221194+00:00,The Defiant Forest,the-defiant-forest:martinique-pink-toe-tarantulas,"Martinique Pink Toe Tarantula, Caribena versicolor - Captive-Bred Arboreal Species",45.0,49.3,9.6
+2026-12-23T13:18:19.221194+00:00,Exotics Unlimited,exotics-unlimited:ephebopus-cyanognathus-blue-fang-tarantula-for-sale,"Ephebopus cyanognathus (Blue Fang Tarantula) 0.75-1""",60.0,85.0,41.7
+2026-12-23T13:18:19.221194+00:00,Exotics Unlimited,exotics-unlimited:heteropoda-pingtungensis-taiwan-orange-huntsman-0-25,"Heteropoda pingtungensis (Taiwan Orange Huntsman Spider) 0.5""",35.0,29.0,17.1
+2026-12-23T13:18:19.221194+00:00,Exotics Unlimited,exotics-unlimited:homoeomma-chilense-chilean-flame-tarantula-0-5-well-established-spiderlings,"Homoeomma chilense (Chilean Flame Tarantula) 0.5""",99.0,125.0,26.3
+2026-12-23T13:18:19.221194+00:00,Exotics Unlimited,exotics-unlimited:euathlus-manicata-black-chilean-black-flame-tarantula-0-5-0-75,"Euathlus manicata ""Black"" (Chilean Black Flame Tarantula) 0.5-0.75""",139.0,175.0,25.9
+2026-12-23T13:18:19.221194+00:00,Ty Dye Exotics,ty-dye-exotics:pandinus-imperator-emperor-scorpion-perfect-beginner-species-live-arrival-guarantee,Pandinus imperator – Emperor Scorpion | Perfect Beginner Species | Live Arrival Guarantee,59.79,49.99,16.4
+2026-12-23T13:18:19.221194+00:00,Ty Dye Exotics,ty-dye-exotics:eresus-walckenaeri-greek-velvet-spider-adorable-plushy-spood-live-arrival-guarantee,Eresus walckenaeri – Greek Velvet Spider | Adorable Live Plushy Spood | Live Arrival Guarantee,69.99,47.18,32.6
+2026-12-23T13:18:19.221194+00:00,Ty Dye Exotics,ty-dye-exotics:poecilotheria-metallica-gooty-sapphire-ornamental-tarantula-stunning-blue-species-live-arrival-guarantee,Poecilotheria metallica – Gooty Sapphire Ornamental Tarantula | Stunning Blue Species | Live Arrival Guarantee,97.99,87.88,10.3
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:xl-dubia-roaches-250ct-auction-10,XL Dubia Roaches 250ct Auction,2265.0,66.0,97.1
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:large-calcigrubs-500ct-auction-10,Large CalciGrubs 500ct Auction,1.0,5.0,400.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:large-dubia-roaches-250ct-auction-8,Large Dubia Roaches 250ct Auction,1.0,53.0,5200.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:24x18x36-67-gallon-arboreal-auction-5,24x18x36 (67 Gallon) Arboreal Auction,1.0,153.0,15200.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:medium-hornworm-24ct-case-of-12-auction-5,Medium Hornworm 24ct (Case Of 12) Auction,1.0,25.0,2400.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:medium-discoid-roaches-500ct-auction-4,Medium Discoid Roaches 500ct Auction,1.0,38.0,3700.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:medium-calcigrubs-500ct-auction-6,Medium CalciGrubs 500ct Auction,1.0,6.0,500.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:medium-mealworm-1-000ct-auction,"Medium Mealworm 1,000ct Auction",1.0,8.0,700.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:xl-dubia-roaches-250ct-auction-11,XL Dubia Roaches 250ct Auction,1.0,40.0,3900.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:large-calcigrubs-500ct-auction-9,Large CalciGrubs 500ct Auction,1.0,10.0,900.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:4x2x2-v3-120-gallon-auction-7,4x2x2 V3 (120 Gallon) Auction,40.0,263.0,557.5
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:125w-heat-panel-reptile-habitat-auction-6,125w Heat Panel Reptile Habitat Auction,20.0,131.0,555.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:medium-hornworm-24ct-case-of-12-auction-4,Medium Hornworm 24ct (Case Of 12) Auction,1.0,25.0,2400.0
+2026-12-23T13:18:19.221194+00:00,DubiaRoaches.com,dubiaroaches:dubia-roaches-medium-500ct-auction-7,Dubia Roaches Medium 500ct Auction,1.0,39.0,3800.0
+2026-12-23T13:18:19.221194+00:00,Fear Not Tarantulas,fear-not-tarantulas:aphonopelma-gabeli-chiricahua-grey-tarantula-about-1-3-1-2,"Aphonopelma gabeli  (Chiricahua Grey, Carlsbad green Tarantula) about 1/2""",42.0,45.0,7.1
+2026-12-23T13:18:19.221194+00:00,Fear Not Tarantulas,fear-not-tarantulas:fufius-gold-spider-for-sale,"Fufius lanicius (Gold Digger Dwarf Spider) About 1/4"" - 1/3""",55.0,45.0,18.2
+2026-12-23T13:18:19.221194+00:00,Fear Not Tarantulas,fear-not-tarantulas:pterinopelma-sazimai-iridescent-blue-tarantula-for-sale,"Lasiocyano sazimai  (Iridescent Blue Tarantula) about 1/2""",42.0,45.0,7.1
+2026-12-23T13:18:19.221194+00:00,Fear Not Tarantulas,fear-not-tarantulas:heterothele-gabonensis-tarantula-for-sale,"Heterothele gabonensis (Gabon Blue Dwarf Baboon Tarantula) about 3/4"" - 1""",42.0,45.0,7.1
+2026-12-23T13:18:19.221194+00:00,Fear Not Tarantulas,fear-not-tarantulas:shipping-change-fedex-center-home-business,Change of shipping method from going to a FedEx center to a home or business.,19.0,14.0,26.3
+2026-12-23T13:18:19.221194+00:00,Exotics Source,exotics-source:regal-jumping-spider-wheatly,Regal Jumping Spider “Wheatly”,75.0,95.0,26.7
+2026-12-23T13:18:19.221194+00:00,Exotics Source,exotics-source:regal-jumping-spider-glowpetal,"Regal Jumping Spider ""Glowpetal""",75.0,95.0,26.7
+2026-12-23T13:18:19.221194+00:00,Exotics Source,exotics-source:regal-jumping-spider-goldilocks,"Regal Jumping Spider ""Goldilocks""",95.0,75.0,21.1
+2026-12-23T13:18:19.221194+00:00,Exotics Source,exotics-source:regal-jumping-spider-aurora,Regal Jumping Spider “Aurora”,75.0,95.0,26.7
+2026-12-23T13:18:19.221194+00:00,Exotics Source,exotics-source:custom-order00000001,Custom Order $95,20.0,95.0,375.0
+2026-12-23T13:18:19.221194+00:00,Spider Shoppe,spider-shoppe:phormictopus-sp-dominican-purple-dominican-purple-birdeater,Phormictopus sp 'Dominican Purple' (Dominican Purple Birdeater),72.0,48.0,33.3
+2026-12-23T13:18:19.221194+00:00,Spider Shoppe,spider-shoppe:ornithoctoninae-sp-siam-satu,Ornithoctoninae sp 'Siam Satu',98.0,68.0,30.6
+2026-12-23T13:18:19.221194+00:00,Spider Shoppe,spider-shoppe:ybyrapora-sooretama-amazon-purple-sapphire,Ybyrapora sooretama (Amazon Purple Sapphire),98.0,78.0,20.4
+2026-12-23T13:18:19.221194+00:00,Spider Shoppe,spider-shoppe:neischnocolus-iquitos-peruvian-sunburst,Neischnocolus iquitos (Peruvian Sunburst),78.0,58.0,25.6
+2026-12-23T13:18:19.221194+00:00,Spider Shoppe,spider-shoppe:hottentotta-trilineatus-dark-eastern-nomad-scorpion,Hottentotta eminii (Eastern Ridgeback),58.0,44.0,24.1
+2026-12-23T13:18:19.221194+00:00,Spider Shoppe,spider-shoppe:hyllus-diardi-giant-jumping-spider-0-25,Hyllus diardi (Giant Jumping Spider),58.0,98.0,69.0
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:hypo-zero-bearded-dragon,Hypo Zero Bearded Dragons,239.95,209.95,12.5
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:amboina-green-sailfin-dragon,Green Sailfin Dragon,139.95,189.95,35.7
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:amazon-tree-boas-normal-phase,Amazon Tree Boas,64.95,69.95,7.7
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:colored-amazon-tree-boas,Colored Amazon Tree Boas,179.95,219.95,22.2
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:guyana-red-tail-boas,Guyana Red Tail Boas,299.95,289.95,3.3
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:mata-mata-turtles,Mata Mata Turtles,579.95,589.95,1.7
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:red-foot-tortoises,Red Foot Tortoises,109.95,139.95,27.3
+2026-12-23T13:18:19.221194+00:00,Big Apple Herp,big-apple-herp:red-bearded-dragons,Red Bearded Dragons,99.0,84.95,14.2
+2026-12-23T13:18:19.221194+00:00,The Bio Dude,the-bio-dude:poecilotheria-metallica-gooty-sapphire-ornamental-tarantula-stunning-blue-species-live-arrival-guarantee,Poecilotheria metallica – Gooty Sapphire Ornamental Tarantula | Stunning Blue Species | TDE,97.99,87.88,10.3
+2026-12-23T13:18:19.221194+00:00,The World of Isopods,the-world-of-isopods:red-ghost-rider-millipede,Red Ghost Rider Millipede,170.0,150.0,11.8
+2026-12-23T13:18:19.221194+00:00,Tar Heel Ants,tar-heel-ants:pogonomyrmex-occidentalis-bundle-20-workersfallen-fortress-bundle,"Pogonomyrmex occidentalis Bundle (40+ workers, Queen)(Fallen Fortress Bundle)",134.99,154.99,14.8
+2026-12-23T13:18:19.221194+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:cecropia-moth-cocoons,Cecropia Moth Cocoon,18.18,60.0,230.0
+2026-12-23T13:18:19.221194+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-pipevine-swallowtail-chrysalis,(Single) Pipevine Swallowtail Chrysalis,10.0,20.0,100.0
+2026-12-23T13:18:19.221194+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-giant-swallowtail-chrysalis,(Single) Giant Swallowtail Chrysalis,10.0,20.0,100.0
+2026-12-23T13:18:19.221194+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-tiger-swallowtail-chrysalis,(Single) Tiger Swallowtail Chrysalis,10.0,20.0,100.0
+2026-12-23T13:18:19.221194+00:00,Sagebrush Butterflies,sagebrush-butterflies:papilio-multicaudata-pusillus-a1-male-female-pairs,Papilio multicaudata pusillus A- [minus] - Male-Female PAIRS,30.0,15.0,50.0

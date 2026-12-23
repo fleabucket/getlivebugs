@@ -238,17 +238,17 @@
             {
               "label": "2-pack Save $$",
               "price": 40.0,
-              "available": false
+              "available": true
             },
             {
               "label": "5-pack Save $$",
               "price": 85.0,
-              "available": false
+              "available": true
             },
             {
               "label": "10-pack",
               "price": 150.0,
-              "available": false
+              "available": true
             },
             {
               "label": "50-PACK",
@@ -1262,45 +1262,6 @@
       },
       "suppliers": [
         {
-          "breeder": "USMANTIS",
-          "product_name": "Sphodromantis lineola Giant African Mantis ooths and live",
-          "price": 32.0,
-          "available": true,
-          "url": "https://usmantis.com/products/sphodromantis-lineola-giant-african-mantis-ooths-and-live",
-          "variants": [
-            {
-              "label": "L2-L3",
-              "price": 32.0,
-              "available": true
-            },
-            {
-              "label": "L4-L5",
-              "price": 37.5,
-              "available": false
-            },
-            {
-              "label": "L6",
-              "price": 40.0,
-              "available": false
-            },
-            {
-              "label": "Ooths",
-              "price": 65.0,
-              "available": false
-            },
-            {
-              "label": "Sub adult male",
-              "price": 60.0,
-              "available": false
-            },
-            {
-              "label": "Sub adult female",
-              "price": 60.0,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "Gallegos Zoological",
           "product_name": "Archispirostreptus gigas (Giant African Millipede)",
           "price": 60.0,
@@ -1366,6 +1327,30 @@
           "url": "https://www.thedefiantforest.com/products/african-tailless-whipscorpion-damon-variegatus"
         },
         {
+          "breeder": "USMANTIS",
+          "product_name": "Neonanduria bolauana Giant African Twig mantis",
+          "price": 35.0,
+          "available": false,
+          "url": "https://usmantis.com/products/neonanduria-bolauana",
+          "variants": [
+            {
+              "label": "L2/3",
+              "price": 35.0,
+              "available": false
+            },
+            {
+              "label": "L4",
+              "price": 42.0,
+              "available": false
+            },
+            {
+              "label": "L6",
+              "price": 50.0,
+              "available": false
+            }
+          ]
+        },
+        {
           "breeder": "Frognose Exotics",
           "product_name": "Giant African Millipede (Archispirostreptus gigas)",
           "price": 49.99,
@@ -1385,8 +1370,8 @@
         }
       ],
       "supplier_count": 7,
-      "in_stock_count": 3,
-      "best_price": 32.0,
+      "in_stock_count": 2,
+      "best_price": 60.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=live+giant+african+mantis&tag=getlivebugs-20",
         "creature_label": "Live Giant African Mantis",
@@ -1965,6 +1950,77 @@
       },
       "suppliers": [
         {
+          "breeder": "USMANTIS",
+          "product_name": "Hymenopus coronatus - Orchid Flower mantis \"Kung Fu Mantis\"",
+          "price": 80.0,
+          "available": true,
+          "url": "https://usmantis.com/products/hymenopus-coronatus-orchid-flower-mantis",
+          "quantity": 5,
+          "per_unit_price": 16.0,
+          "variants": [
+            {
+              "label": "L2/3 Nymph",
+              "price": 85.0,
+              "available": false
+            },
+            {
+              "label": "5 pack L2/3 Nymphs Save$$",
+              "price": 300.0,
+              "available": false
+            },
+            {
+              "label": "10-L2/3 Breeders group Save $$",
+              "price": 600.0,
+              "available": false
+            },
+            {
+              "label": "L4",
+              "price": 85.0,
+              "available": true
+            },
+            {
+              "label": "Pair of 4/5 orchids",
+              "price": 160.0,
+              "available": false
+            },
+            {
+              "label": "L5 male",
+              "price": 95.0,
+              "available": false
+            },
+            {
+              "label": "L5 Female",
+              "price": 95.0,
+              "available": false
+            },
+            {
+              "label": "Sub adult female",
+              "price": 125.0,
+              "available": false
+            },
+            {
+              "label": "Sub adult male",
+              "price": 80.0,
+              "available": false
+            },
+            {
+              "label": "Adult male",
+              "price": 125.0,
+              "available": false
+            },
+            {
+              "label": "Adult female",
+              "price": 150.0,
+              "available": false
+            },
+            {
+              "label": "Ooth",
+              "price": 350.0,
+              "available": false
+            }
+          ]
+        },
+        {
           "breeder": "PanTerra Pets",
           "product_name": "Orchid Mantis (H. coronatus)",
           "price": 49.99,
@@ -2018,9 +2074,9 @@
           "url": "https://theworldofisopods.com/products/orchid-mantis"
         }
       ],
-      "supplier_count": 3,
-      "in_stock_count": 0,
-      "best_price": null,
+      "supplier_count": 4,
+      "in_stock_count": 1,
+      "best_price": 80.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=live+orchid+mantis&tag=getlivebugs-20",
         "creature_label": "Live Orchid Mantis",
@@ -3039,11 +3095,11 @@
         },
         {
           "breeder": "Fear Not Tarantulas",
-          "product_name": "Grammostola rosea RCF (Chilean Rose Tarantula) Red Color Form about  3/4\" - 1\"",
+          "product_name": "Grammostola rosea RCF (Chilean Rose Tarantula) Red Color Form about  3/4\"",
           "price": 65.0,
           "available": true,
           "url": "https://fearnottarantulas.com/products/grammostola-rosea-chilean-rose-tarantula-for-sale",
-          "size": "3/4–1\"",
+          "size": "3/4\"",
           "world": "New World",
           "variants": [
             {
@@ -3692,11 +3748,11 @@
         },
         {
           "breeder": "Fear Not Tarantulas",
-          "product_name": "Tliltocatl albopilosus (Curlyhair Tarantula) about 1/3\" - 1/2\"",
+          "product_name": "Tliltocatl albopilosus (Curlyhair Tarantula) about  1/2\" - 3/4\"",
           "price": 35.0,
           "available": true,
           "url": "https://fearnottarantulas.com/products/tliltocatl-albopilosus-curlyhair-tarantula-brachypelma-1",
-          "size": "1/3–1/2\"",
+          "size": "1/2–3/4\"",
           "world": "New World",
           "variants": [
             {
@@ -4403,6 +4459,32 @@
           ]
         },
         {
+          "breeder": "Micro Wilderness",
+          "product_name": "Brachypelma hamorii - Unsexed - Mexican Red knee Tarantula",
+          "price": 59.99,
+          "available": true,
+          "url": "https://www.microwilderness.com/products/brachypelma-hamorii",
+          "size": "1\"",
+          "sex": "Unsexed",
+          "variants": [
+            {
+              "label": "1”",
+              "price": 59.99,
+              "available": false
+            },
+            {
+              "label": "1.5”",
+              "price": 99.99,
+              "available": false
+            },
+            {
+              "label": "2” suspected females",
+              "price": 179.99,
+              "available": true
+            }
+          ]
+        },
+        {
           "breeder": "Exotics Source",
           "product_name": "Mexican Red Knee",
           "price": 85.0,
@@ -4424,32 +4506,6 @@
           "price": 50.0,
           "available": false,
           "url": "https://www.fangztv.com/products/brachypelma-hamorii-2-mexican-red-knee-tarantula"
-        },
-        {
-          "breeder": "Micro Wilderness",
-          "product_name": "Brachypelma hamorii - Unsexed - Mexican Red knee Tarantula",
-          "price": 59.99,
-          "available": false,
-          "url": "https://www.microwilderness.com/products/brachypelma-hamorii",
-          "size": "1\"",
-          "sex": "Unsexed",
-          "variants": [
-            {
-              "label": "1”",
-              "price": 59.99,
-              "available": false
-            },
-            {
-              "label": "1.5”",
-              "price": 99.99,
-              "available": false
-            },
-            {
-              "label": "2” suspected females",
-              "price": 179.99,
-              "available": false
-            }
-          ]
         },
         {
           "breeder": "Gallegos Zoological",
@@ -4498,7 +4554,7 @@
         }
       ],
       "supplier_count": 9,
-      "in_stock_count": 5,
+      "in_stock_count": 6,
       "best_price": 36.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=mexican+red+knee+tarantula+tarantula&tag=getlivebugs-20",
@@ -4582,6 +4638,17 @@
           "available": true,
           "url": "https://buddha-bugs.com/products/tliltocatl-vagans-mexican-red-rump-tarantula-for-sale",
           "size": "0.5\""
+        },
+        {
+          "breeder": "Fear Not Tarantulas",
+          "product_name": "Tliltocatl vagans (Mexican Redrump Tarantula) about 1\" +",
+          "price": 45.0,
+          "available": true,
+          "url": "https://fearnottarantulas.com/products/tliltocatl-brachypelma-vagans-mexican-redrump-tarantula-for-sale",
+          "size": "1\"",
+          "life_stage": "Spiderling",
+          "world": "New World",
+          "habitat": "Terrestrial"
         },
         {
           "breeder": "Big Apple Herp",
@@ -4668,8 +4735,8 @@
           ]
         }
       ],
-      "supplier_count": 5,
-      "in_stock_count": 2,
+      "supplier_count": 6,
+      "in_stock_count": 3,
       "best_price": 20.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=mexican+red+rump+tarantula+tarantula&tag=getlivebugs-20",
@@ -6028,7 +6095,7 @@
       "price_range": "1-2",
       "best_price": 1.0,
       "supplier_count": 14,
-      "in_stock_count": 11,
+      "in_stock_count": 10,
       "suppliers": [
         {
           "breeder": "The Defiant Forest",
@@ -6072,32 +6139,6 @@
           "price": 1.0,
           "available": true,
           "url": "https://holypolyisopods.com/products/powder-orange-isopods-porcellionides-pruinosus"
-        },
-        {
-          "breeder": "Buddha Bugs",
-          "product_name": "Porcellionides pruinosus (powder blue isopod)",
-          "price": 12.0,
-          "available": true,
-          "url": "https://buddha-bugs.com/products/porcellionides-pruinosus-powder-blue-for-sale",
-          "quantity": 12,
-          "per_unit_price": 1.0,
-          "variants": [
-            {
-              "label": "12 ct",
-              "price": 12.0,
-              "available": true
-            },
-            {
-              "label": "24 ct",
-              "price": 20.0,
-              "available": false
-            },
-            {
-              "label": "48 ct",
-              "price": 30.0,
-              "available": false
-            }
-          ]
         },
         {
           "breeder": "DubiaRoaches.com",
@@ -6301,6 +6342,32 @@
             {
               "label": "40 Count",
               "price": 26.0,
+              "available": false
+            }
+          ]
+        },
+        {
+          "breeder": "Buddha Bugs",
+          "product_name": "Porcellionides pruinosus (powder blue isopod)",
+          "price": 12.0,
+          "available": false,
+          "url": "https://buddha-bugs.com/products/porcellionides-pruinosus-powder-blue-for-sale",
+          "quantity": 12,
+          "per_unit_price": 1.0,
+          "variants": [
+            {
+              "label": "12 ct",
+              "price": 12.0,
+              "available": false
+            },
+            {
+              "label": "24 ct",
+              "price": 20.0,
+              "available": false
+            },
+            {
+              "label": "48 ct",
+              "price": 30.0,
               "available": false
             }
           ]
@@ -6789,11 +6856,11 @@
         },
         {
           "breeder": "Fear Not Tarantulas",
-          "product_name": "Phidippus regius (Jumping Spider) about 1/3\" - 1/2\"",
+          "product_name": "Phidippus regius (Jumping Spider) about 1/2\" - 3/4\"",
           "price": 45.0,
           "available": true,
           "url": "https://fearnottarantulas.com/products/phidippus-regius-jumping-spider-white",
-          "size": "1/3–1/2\"",
+          "size": "1/2–3/4\"",
           "life_stage": "Spiderling",
           "world": "New World",
           "habitat": "Arboreal"
@@ -7598,7 +7665,7 @@
       "price_range": "60-150",
       "best_price": 38.89,
       "supplier_count": 10,
-      "in_stock_count": 5,
+      "in_stock_count": 6,
       "suppliers": [
         {
           "breeder": "Buddha Bugs",
@@ -7706,6 +7773,17 @@
           "url": "https://www.fangztv.com/products/monocentropus-balfouri-2-socotra-island-blue-baboon-kept-communally"
         },
         {
+          "breeder": "Fear Not Tarantulas",
+          "product_name": "Monocentropus balfouri (Socotra Island Blue Baboon) about 1\"",
+          "price": 65.0,
+          "available": true,
+          "url": "https://fearnottarantulas.com/products/monocentropus-balfouri-socotra-island-blue-baboon",
+          "size": "1\"",
+          "life_stage": "Spiderling",
+          "world": "Old World",
+          "habitat": "Terrestrial"
+        },
+        {
           "breeder": "Exotics Unlimited",
           "product_name": "Monocentropus balfouri (Socotra Island Blue Baboon Tarantula) 0.75-1\"",
           "price": 55.0,
@@ -7781,17 +7859,6 @@
               "available": false
             }
           ]
-        },
-        {
-          "breeder": "Fear Not Tarantulas",
-          "product_name": "Monocentropus balfouri (Socotra Island Blue Baboon) about 1 1/2\" +",
-          "price": 65.0,
-          "available": false,
-          "url": "https://fearnottarantulas.com/products/monocentropus-balfouri-socotra-island-blue-baboon",
-          "size": "1 1/2\"",
-          "life_stage": "Spiderling",
-          "world": "Old World",
-          "habitat": "Terrestrial"
         }
       ],
       "amazon": {
@@ -7896,11 +7963,6 @@
             {
               "label": "Adult (FC)",
               "price": 24.95,
-              "available": true
-            },
-            {
-              "label": "SIX PACK of Babies CB",
-              "price": 29.95,
               "available": true
             }
           ]
@@ -8273,49 +8335,10 @@
       "photo_caption": null,
       "photo_is_base_species": false,
       "price_range": "20-50",
-      "best_price": 32.0,
+      "best_price": 60.0,
       "supplier_count": 8,
-      "in_stock_count": 3,
+      "in_stock_count": 2,
       "suppliers": [
-        {
-          "breeder": "USMANTIS",
-          "product_name": "Sphodromantis lineola Giant African Mantis ooths and live",
-          "price": 32.0,
-          "available": true,
-          "url": "https://usmantis.com/products/sphodromantis-lineola-giant-african-mantis-ooths-and-live",
-          "variants": [
-            {
-              "label": "L2-L3",
-              "price": 32.0,
-              "available": true
-            },
-            {
-              "label": "L4-L5",
-              "price": 37.5,
-              "available": false
-            },
-            {
-              "label": "L6",
-              "price": 40.0,
-              "available": false
-            },
-            {
-              "label": "Ooths",
-              "price": 65.0,
-              "available": false
-            },
-            {
-              "label": "Sub adult male",
-              "price": 60.0,
-              "available": false
-            },
-            {
-              "label": "Sub adult female",
-              "price": 60.0,
-              "available": false
-            }
-          ]
-        },
         {
           "breeder": "Gallegos Zoological",
           "product_name": "Archispirostreptus gigas (Giant African Millipede)",
@@ -8401,6 +8424,30 @@
             {
               "label": "1 Millepede - Baby size (captive born)",
               "price": 29.99,
+              "available": false
+            }
+          ]
+        },
+        {
+          "breeder": "USMANTIS",
+          "product_name": "Neonanduria bolauana Giant African Twig mantis",
+          "price": 35.0,
+          "available": false,
+          "url": "https://usmantis.com/products/neonanduria-bolauana",
+          "variants": [
+            {
+              "label": "L2/3",
+              "price": 35.0,
+              "available": false
+            },
+            {
+              "label": "L4",
+              "price": 42.0,
+              "available": false
+            },
+            {
+              "label": "L6",
+              "price": 50.0,
               "available": false
             }
           ]
@@ -8754,7 +8801,7 @@
             {
               "label": "Click Here to Add Additional Orders - Save on Shipping at Check Out",
               "price": 19.95,
-              "available": false
+              "available": true
             },
             {
               "label": "2 orders of Purple Ivory",
@@ -10440,8 +10487,8 @@
   "meta": {
     "total_species": 58,
     "total_suppliers": 40,
-    "last_updated": "December 20, 2026",
-    "next_update": "December 23, 2026",
-    "last_updated_iso": "2026-12-20T11:51:55.924133+00:00"
+    "last_updated": "December 23, 2026",
+    "next_update": "December 27, 2026",
+    "last_updated_iso": "2026-12-23T13:23:39.065403+00:00"
   }
 }
