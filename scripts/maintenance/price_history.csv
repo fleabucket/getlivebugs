@@ -8047,3 +8047,60 @@ timestamp,supplier,product_id,product_name,old_price,new_price,change_pct
 2026-12-23T13:18:19.221194+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-giant-swallowtail-chrysalis,(Single) Giant Swallowtail Chrysalis,10.0,20.0,100.0
 2026-12-23T13:18:19.221194+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:single-tiger-swallowtail-chrysalis,(Single) Tiger Swallowtail Chrysalis,10.0,20.0,100.0
 2026-12-23T13:18:19.221194+00:00,Sagebrush Butterflies,sagebrush-butterflies:papilio-multicaudata-pusillus-a1-male-female-pairs,Papilio multicaudata pusillus A- [minus] - Male-Female PAIRS,30.0,15.0,50.0
+2026-12-27T12:49:49.523748+00:00,The Defiant Forest,the-defiant-forest:cappuccino-isopod-cubaris-sp,"Cappuccino Isopod, Cubaris Sp.",24.0,25.0,4.2
+2026-12-27T12:49:49.523748+00:00,The Defiant Forest,the-defiant-forest:giant-african-olive-speckled-leg-millipede-telodeinopus-aoutii-captive-bred,"Giant Olive Speckled Leg Millipede, Telodeinopus aoutii - Captive Bred",24.0,27.0,12.5
+2026-12-27T12:49:49.523748+00:00,DubiaRoaches.com,dubiaroaches:large-calcigrubs-500ct-auction-12,Large CalciGrubs 500ct Auction,1.0,8.0,700.0
+2026-12-27T12:49:49.523748+00:00,DubiaRoaches.com,dubiaroaches:large-mealworm-500ct-auction-1,Large Mealworm 500ct Auction,1.0,9.0,800.0
+2026-12-27T12:49:49.523748+00:00,DubiaRoaches.com,dubiaroaches:24x18x36-67-gallon-arboreal-auction-6,24x18x36 (67 Gallon) Arboreal Auction,1.0,141.0,14000.0
+2026-12-27T12:49:49.523748+00:00,DubiaRoaches.com,dubiaroaches:medium-hornworm-24ct-case-of-12-auction-6,Medium Hornworm 24ct (Case Of 12) Auction,1.0,21.0,2000.0
+2026-12-27T12:49:49.523748+00:00,DubiaRoaches.com,dubiaroaches:xl-dubia-roaches-250ct-auction-12,XL Dubia Roaches 250ct Auction,1.0,39.0,3800.0
+2026-12-27T12:49:49.523748+00:00,DubiaRoaches.com,dubiaroaches:large-discoid-250ct-auction-2,Large Discoid 250ct Auction,1.0,40.0,3900.0
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-agatha,Regal Jumping Spider “Agatha”,75.0,95.0,26.7
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-mary,Regal Jumping Spider “Mary”,75.0,95.0,26.7
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-mavis,Regal Jumping Spider “Mavis”,95.0,75.0,21.1
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-torch,Regal Jumping Spider “Torch”,95.0,75.0,21.1
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-fern-spice,Regal Jumping Spider “Fern Spice”,95.0,75.0,21.1
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-coven,"Regal Jumping Spider ""Coven""",75.0,95.0,26.7
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-lunaria,"Regal Jumping Spider ""Lunaria""",95.0,75.0,21.1
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-starlight,"Regal Jumping Spider ""Starlight""",95.0,75.0,21.1
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-fruity-pebbles,Regal Jumping Spider “Fruity Pebbles”,75.0,95.0,26.7
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-bambi,"Regal Jumping Spider ""Bambi""",95.0,75.0,21.1
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-fig,"Regal Jumping Spider ""Fig""",75.0,95.0,26.7
+2026-12-27T12:49:49.523748+00:00,Exotics Source,exotics-source:regal-jumping-spider-hippy,"Regal Jumping Spider ""Hippy""",95.0,75.0,21.1
+2026-12-27T12:49:49.523748+00:00,Micro Wilderness,micro-wilderness:pamphobeteus-sp-machala-unsexed-purple-bloom,Pamphobeteus sp Machala - female- Purple Bloom,379.99,249.99,34.2
+2026-12-27T12:49:49.523748+00:00,Micro Wilderness,micro-wilderness:pamphobeteus-sp-mascara-mascara-birdeater-female,Pamphobeteus sp. Mascara - Mascara Birdeater Female,199.99,249.99,25.0
+2026-12-27T12:49:49.523748+00:00,Buddha Bugs,buddha-bugs:eresus-walckenaeri-greek-lady-bird-spider-for-sale,"Eresus walckenaeri (Walckenaer's ladybird spider) 0.25"" COMING SOON",75.0,55.0,26.7
+2026-12-27T12:49:49.523748+00:00,Buddha Bugs,buddha-bugs:heteropoda-davidbowie-david-bowie-huntsman-spider-for-sale,"Heteropoda davidbowie (David Bowie huntsman spider) 0.33""",40.0,25.0,37.5
+2026-12-27T12:49:49.523748+00:00,Buddha Bugs,buddha-bugs:phormictopus-sp-dominican-purple-dominican-purple-tarantula-for-sale,"Phormictopus sp. 'Dominican purple' (Dominican purple tarantula) 0.75""-1""",80.0,70.0,12.5
+2026-12-27T12:49:49.523748+00:00,Buddha Bugs,buddha-bugs:ephebopus-uatuman-emerald-skeleton-tarantula-for-sale,"Ephebopus uatuman (emerald skeleton tarantula) 0.75""",60.0,65.0,8.3
+2026-12-27T12:49:49.523748+00:00,Buddha Bugs,buddha-bugs:harpactira-pulchripes-golden-blue-legged-baboon-tarantula-for-sale,"Harpactira pulchripes (golden blue-legged baboon tarantula) 0.75""",60.0,65.0,8.3
+2026-12-27T12:49:49.523748+00:00,Buddha Bugs,buddha-bugs:poecilotheria-vittata-ghost-ornamental-tarantula-for-sale,"Poecilotheria vittata (ghost ornamental tarantula) 1""-1.5"" TX SALES ONLY",35.0,50.0,42.9
+2026-12-27T12:49:49.523748+00:00,Buddha Bugs,buddha-bugs:chromatopelma-cyaneopubescens-green-bottle-blue-tarantula-for-sale,"Chromatopelma cyaneopubescens (green bottle blue tarantula) 0.66""",70.0,75.0,7.1
+2026-12-27T12:49:49.523748+00:00,American Reptile Distributors,american-reptile-distributors:hypomelanistic-common-snapping-turtle-2024-07-chelydra-serpentina,Hypomelanistic Common Snapping Turtle 2024 #07  (Chelydra serpentina),199.99,99.99,50.0
+2026-12-27T12:49:49.523748+00:00,American Reptile Distributors,american-reptile-distributors:hypomelanistic-florida-snapping-turtle-2024-07-chelydra-serpentina-osceola,Hypomelanistic Florida Snapping Turtle 2024 #07  (Chelydra serpentina osceola),199.99,99.99,50.0
+2026-12-27T12:49:49.523748+00:00,American Reptile Distributors,american-reptile-distributors:siamese-razor-backed-musk-turtle-babies-1-sternotherus-odoratus,Siamese Razor-backed Musk Turtle Babies #1 (Sternotherus odoratus),999.99,1499.99,50.0
+2026-12-27T12:49:49.523748+00:00,American Reptile Distributors,american-reptile-distributors:hypomelanistic-common-snapping-turtle-2024-06-chelydra-serpentina,Hypomelanistic Common Snapping Turtle 2024 #06  (Chelydra serpentina),149.99,99.99,33.3
+2026-12-27T12:49:49.523748+00:00,Coast2Coast Beetles,coast2coast-beetles:dorcus-hopei-binodulosus-adult-male,Dorcus hopei hopei Adult male,100.0,120.0,20.0
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:rpk-pvfs-seed-tin-gourmet-flavors,Gift Seed Tin - Gourmet Flavors Collection,26.99,31.99,18.5
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:org-viking-purple-potato-lb-15250,Organic Viking Purple Seed Potato (lb),9.99,4.99,50.1
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:out-org-french-fingerling-potato-lb,Organic French Fingerling Seed Potato (lb),10.99,4.99,54.6
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:organic-purple-fiesta-seed-potatoes-lb-1,Organic Purple Fiesta Seed Potato (lb),9.99,4.99,50.1
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:org-all-blue-potato-lb-15247,Organic All Blue Seed Potato (lb),6.99,4.99,28.6
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:organic-purple-violet-seed-potatoes-lb,Organic Purple Violet Seed Potato (lb),7.39,4.99,32.5
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:organic-russian-banana-fingerling-potatoes-lb,Organic Russian Banana Fingerling Seed Potato (lb),7.19,4.99,30.6
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:dark-purple-opal-basil-seeds-organic,Dark Purple Opal Basil Seeds (Organic),2.79,3.99,43.0
+2026-12-27T12:49:49.523748+00:00,Grow Organic,grow-organic:early-wonder-tall-beet-seeds-organic,Early Wonder Tall Beet Seeds (Organic),2.79,3.99,43.0
+2026-12-27T12:49:49.523748+00:00,Tar Heel Ants,tar-heel-ants:myrmecocystus-mimicus-mini-hearth-bundle5-10-workers-ants-only,"Myrmecocystus mimicus  (5-10 workers, Queen)w/ Mini Hearth",89.99,104.99,16.7
+2026-12-27T12:49:49.523748+00:00,Tar Heel Ants,tar-heel-ants:myrmecocystus-mimicus-5-10-workers-queen-ants-only-1,"Myrmecocystus mimicus (5-10 workers, Queen)(Ants Only)",40.0,64.99,62.5
+2026-12-27T12:49:49.523748+00:00,Tar Heel Ants,tar-heel-ants:pogonomyrmex-occidentalis-5-10-workers-queenants-only,"Pogonomyrmex occidentalis (15-20 workers, Queen)(Ants Only)",45.0,62.0,37.8
+2026-12-27T12:49:49.523748+00:00,Tar Heel Ants,tar-heel-ants:pogonomyrmex-barbatus-colony-5-10-workers-1,Pogonomyrmex barbatus Colony (15+ workers),50.0,60.0,20.0
+2026-12-27T12:49:49.523748+00:00,Tar Heel Ants,tar-heel-ants:pogonomyrmex-barbatus-colony-3-5-workersmini-hearth-bundle,"Pogonomyrmex barbatus Colony (15+ workers, Queen) w/ Mini Hearth",90.0,100.0,11.1
+2026-12-27T12:49:49.523748+00:00,Tar Heel Ants,tar-heel-ants:pogonomyrmex-occidentalis-colony-1-5-workersmini-hearth-bundle,"Pogonomyrmex occidentalis (25-30 workers, Queen)w/ Mini Hearth Formicarium",89.99,102.0,13.3
+2026-12-27T12:49:49.523748+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:large-orange-sulphur-caterpillars-chrysalis,Large Orange Sulphur Caterpillars or Chrysalis,45.0,65.0,44.4
+2026-12-27T12:49:49.523748+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:atala-butterfly-caterpillars-or-chrysalis,Atala Butterfly Caterpillars or Chrysalis,55.0,65.0,18.2
+2026-12-27T12:49:49.523748+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:gulf-fritillary-caterpillar-or-chrysalis-preorder,Gulf Fritillary Caterpillar or Chrysalis,55.0,75.0,36.4
+2026-12-27T12:49:49.523748+00:00,JMZ Butterfly Farm,jmz-butterfly-farm:zebra-swallowtail-caterpillars-or-chrysalis,Zebra Swallowtail Caterpillars or Chrysalis,60.0,80.0,33.3
+2026-12-27T12:49:49.523748+00:00,AntGear,antgear:novomessor-cockerelli,Desert Long-Legged Ants (Novomessor cockerelli),49.99,64.99,30.0
+2026-12-27T12:49:49.523748+00:00,AntGear,antgear:pogonomyrmex-barbatus,Red Harvester Ant (Pogonomyrmex barbatus),34.99,59.99,71.4
+2026-12-27T12:49:49.523748+00:00,AntGear,antgear:pogo-occidentalis,Western Harvester Ants (Pogonomyrmex occidentalis),49.99,54.99,10.0
+2026-12-27T12:49:49.523748+00:00,AntGear,antgear:pogonomyrmex-rugosus,Rough Harvester Ant (Pogonomyrmex rugosus),34.99,59.99,71.4

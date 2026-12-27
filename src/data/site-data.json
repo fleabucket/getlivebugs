@@ -1464,12 +1464,12 @@
             {
               "label": "L2/L3",
               "price": 32.0,
-              "available": true
+              "available": false
             },
             {
               "label": "L4",
               "price": 38.0,
-              "available": true
+              "available": false
             },
             {
               "label": "Subadult Female",
@@ -2842,7 +2842,7 @@
             {
               "label": "MAKE IT A PACKAGE! 🛖🛖🛖",
               "price": 120.0,
-              "available": true
+              "available": false
             }
           ]
         },
@@ -4020,7 +4020,7 @@
         },
         {
           "breeder": "Buddha Bugs",
-          "product_name": "Theraphosa blondi (goliath bird-eating tarantula) 1.5\"",
+          "product_name": "Theraphosa blondi (goliath bird-eating tarantula) 1.5\" COMING SOON",
           "price": 110.0,
           "available": false,
           "url": "https://buddha-bugs.com/products/theraphosa-blondi-goliath-bird-eating-tarantula-for-sale",
@@ -4188,14 +4188,6 @@
           ]
         },
         {
-          "breeder": "Buddha Bugs",
-          "product_name": "Chromatopelma cyaneopubescens (green bottle blue tarantula) 0.66\"",
-          "price": 70.0,
-          "available": true,
-          "url": "https://buddha-bugs.com/products/chromatopelma-cyaneopubescens-green-bottle-blue-tarantula-for-sale",
-          "size": "0.66\""
-        },
-        {
           "breeder": "Fear Not Tarantulas",
           "product_name": "Chromatopelma cyaneopubescens (Green BottleBlue, GBB Tarantula) about 1\" - 1 1/4\"",
           "price": 75.0,
@@ -4217,6 +4209,14 @@
               "available": true
             }
           ]
+        },
+        {
+          "breeder": "Buddha Bugs",
+          "product_name": "Chromatopelma cyaneopubescens (green bottle blue tarantula) 0.66\"",
+          "price": 75.0,
+          "available": true,
+          "url": "https://buddha-bugs.com/products/chromatopelma-cyaneopubescens-green-bottle-blue-tarantula-for-sale",
+          "size": "0.66\""
         },
         {
           "breeder": "TC Insects",
@@ -4640,17 +4640,6 @@
           "size": "0.5\""
         },
         {
-          "breeder": "Fear Not Tarantulas",
-          "product_name": "Tliltocatl vagans (Mexican Redrump Tarantula) about 1\" +",
-          "price": 45.0,
-          "available": true,
-          "url": "https://fearnottarantulas.com/products/tliltocatl-brachypelma-vagans-mexican-redrump-tarantula-for-sale",
-          "size": "1\"",
-          "life_stage": "Spiderling",
-          "world": "New World",
-          "habitat": "Terrestrial"
-        },
-        {
           "breeder": "Big Apple Herp",
           "product_name": "Mexican Red Rump Tarantulas",
           "price": 69.95,
@@ -4733,10 +4722,21 @@
               "available": false
             }
           ]
+        },
+        {
+          "breeder": "Fear Not Tarantulas",
+          "product_name": "Tliltocatl vagans (Mexican Redrump Tarantula) about 1\" +",
+          "price": 45.0,
+          "available": false,
+          "url": "https://fearnottarantulas.com/products/tliltocatl-brachypelma-vagans-mexican-redrump-tarantula-for-sale",
+          "size": "1\"",
+          "life_stage": "Spiderling",
+          "world": "New World",
+          "habitat": "Terrestrial"
         }
       ],
       "supplier_count": 6,
-      "in_stock_count": 3,
+      "in_stock_count": 2,
       "best_price": 20.0,
       "amazon": {
         "creature_url": "https://www.amazon.com/s?k=mexican+red+rump+tarantula+tarantula&tag=getlivebugs-20",
@@ -5912,7 +5912,7 @@
             {
               "label": "20 Giant Gray Isopods",
               "price": 10.0,
-              "available": true
+              "available": false
             },
             {
               "label": "50 Giant Gray Isopods",
@@ -9158,7 +9158,7 @@
       "price_range": "8-15",
       "best_price": 9.99,
       "supplier_count": 10,
-      "in_stock_count": 9,
+      "in_stock_count": 8,
       "suppliers": [
         {
           "breeder": "US Invertebrate LLC",
@@ -9305,25 +9305,6 @@
           ]
         },
         {
-          "breeder": "The World of Isopods",
-          "product_name": "Blue Death Feigning Beetles",
-          "price": 15.0,
-          "available": true,
-          "url": "https://theworldofisopods.com/products/blue-death-feigning-beetles",
-          "variants": [
-            {
-              "label": "1",
-              "price": 15.0,
-              "available": true
-            },
-            {
-              "label": "5",
-              "price": 65.0,
-              "available": false
-            }
-          ]
-        },
-        {
           "breeder": "Insect Sales",
           "product_name": "Desert Ironclad Beetle or  Blue Death Feigning Beetle-Educational and Fun",
           "price": 19.99,
@@ -9397,6 +9378,25 @@
           "price": 11.99,
           "available": false,
           "url": "https://gallegoszoologicalsupply.com/products/asbolus-verrucosus-blue-death-feigning-beetle"
+        },
+        {
+          "breeder": "The World of Isopods",
+          "product_name": "Blue Death Feigning Beetles",
+          "price": 15.0,
+          "available": false,
+          "url": "https://theworldofisopods.com/products/blue-death-feigning-beetles",
+          "variants": [
+            {
+              "label": "1",
+              "price": 15.0,
+              "available": false
+            },
+            {
+              "label": "5",
+              "price": 65.0,
+              "available": false
+            }
+          ]
         }
       ],
       "amazon": {
@@ -9493,12 +9493,12 @@
             {
               "label": "Adult Pair (♂Major ♀Assorted)",
               "price": 199.99,
-              "available": false
+              "available": true
             },
             {
               "label": "Adult Male (♂Assorted)",
               "price": 99.99,
-              "available": false
+              "available": true
             },
             {
               "label": "Adult Male (♂Major)",
@@ -10487,8 +10487,8 @@
   "meta": {
     "total_species": 58,
     "total_suppliers": 40,
-    "last_updated": "December 23, 2026",
-    "next_update": "December 27, 2026",
-    "last_updated_iso": "2026-12-23T13:23:39.065403+00:00"
+    "last_updated": "December 27, 2026",
+    "next_update": "December 30, 2026",
+    "last_updated_iso": "2026-12-27T12:55:04.737882+00:00"
   }
 }
